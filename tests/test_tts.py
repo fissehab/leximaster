@@ -183,3 +183,29 @@ def test_a_fault_counts_only_when_both_models_hear_it():
     assert tts.failures(far, far, rare=False, small_match=0.5) == ["distance"]
     assert tts.failures(far, far, rare=True, small_match=0.5) == []           # rare: distance only reported
     assert tts.failures({"syllables": 1}, {"syllables": -1}, rare=True, small_match=0.5) == []
+
+
+class SlipReader:
+    """Kokoro's reading of single words, for the first-sound check."""
+    READ = {"heap": "hˈiːp", "keep": "kˈiːp", "on": "ˈɑːn", "lender": "lˈɛndɚ", "blender": "blˈɛndɚ",
+            "knew": "nˈuː", "new": "nˈuː", "fail": "fˈeɪl", "veil": "vˈeɪl", "safe": "sˈeɪf",
+            "medal": "mˈɛdəl", "metal": "mˈɛɾəl", "crest": "kɹˈɛst", "rest": "ɹˈɛst"}
+
+    def phonemize(self, text):
+        return self.READ[text.lower().strip(".")]
+
+
+def test_the_check_flags_a_word_started_wrongly():
+    """af_heart sometimes starts a word with another consonant: heap on heard
+    as "keep on" (2026-11-28). A homophone or a change later in the word is
+    no slip."""
+    r = SlipReader()
+    assert tts.onset_slip("heap on", "Keep on.", r) == "heap→keep"
+    assert tts.onset_slip("lender", "Blender", r) == "lender→blender"
+    assert tts.onset_slip("fail-safe", "Veil safe.", r) == "fail→veil"
+    assert tts.onset_slip("crest", "Rest.", r) == "crest→rest"
+    assert tts.onset_slip("knew", "New.", r) == ""                 # sounds the same
+    assert tts.onset_slip("medal", "Metal", r) == ""               # same first letter
+    assert tts.onset_slip("heap on", "Keep on going.", r) == ""    # not the same words
+    assert tts.failures({"onset": "heap→keep"}, {"onset": "heap→keep"}, False, 0.67) == ["onset"]
+    assert tts.failures({"onset": "heap→keep"}, {}, False, 1.0) == []   # the larger model must agree

@@ -185,6 +185,10 @@ FROM_IPA: set[str] = {
     "reel off", "so that", "sous-chef", "such-and-such", "writing on the wall",
     # Plurals Kokoro reads as another word's: "bases" of base, "diagnoses" the verb.
     "axes", "bases", "diagnoses", "dreamt", "theses",
+    # Started wrongly when read from the text ("bone shilling", "cease and
+    # assist"); right from the IPA by Whisper large-v3-turbo (2026-11-28).
+    "am", "bone-chilling", "cease and desist", "ex-con", "house-train", "house-trained", "island-hop",
+    "mayoral", "pulse-pounding", "sharia",
 }
 
 
@@ -597,14 +601,50 @@ def flags(word: str, ph: str, heard: str, tokenizer) -> dict:
     d = min(distance(mine, heard_ph), distance(read, heard_ph))
     if d > 0.35:
         out["distance"] = round(d, 2)
+    if slip := onset_slip(word, heard, tokenizer):
+        out["onset"] = slip
     return out
+
+
+_VOWEL = re.compile(r"[aeiouæɑɒɔəɛɜɚɪʊʌᵻᵊAEOWY]")
+
+
+def _split_onset(flat: str) -> tuple[str, str]:
+    """A word's phonemes cut before the first vowel: its onset and the rest."""
+    m = _VOWEL.search(flat)
+    return (flat[:m.start()], flat[m.start():]) if m else (flat, "")
+
+
+def onset_slip(word: str, heard: str, tokenizer) -> str:
+    """"heap→keep" when the heard words are the entry's words, one of them
+    with a different first consonant sound and the rest the same: af_heart
+    sometimes starts a word wrongly (heap on as "keep on", fail-safe as "veil
+    safe", lender as "blender"), which the syllable and distance checks let
+    through. A homophone ("knew" heard as "new") is no slip. "" when none."""
+    if not re.match(r"(?:a|an|the)\b", word, re.I):
+        heard = re.sub(r"^\s*(?:a|an|the)\b\s*", "", heard, flags=re.I)
+    own = re.findall(r"[a-z']+", word.lower())
+    said = re.findall(r"[a-z']+", spell_numbers(heard).lower())
+    if len(own) != len(said):
+        return ""
+    for o, h in zip(own, said):
+        if o == h or o[0] == h[0]:   # every slip found changes the first letter
+            continue
+        po, ph = _flat(tokenizer.phonemize(o)), _flat(tokenizer.phonemize(h))
+        if po == ph:
+            continue
+        (oo, ro), (oh, rh) = _split_onset(po), _split_onset(ph)
+        if oo != oh and ro == rh:
+            return f"{o}→{h}"
+    return ""
 
 
 def failures(base: dict, small: dict, rare: bool, small_match: float) -> list[str]:
     """A fault counts only when a second, larger model (small.en) hears the
     same one: the same added s, syllables missing or added the same way, or
-    (for a common word) a word far from it. A rare word or a name never fails
-    on distance alone."""
+    (for a common word) a word far from it, or a word starting with another
+    consonant (onset_slip). A rare word or a name never fails on distance
+    alone."""
     out = []
     if base.get("plural") and small.get("plural"):
         out.append("plural")
@@ -612,7 +652,16 @@ def failures(base: dict, small: dict, rare: bool, small_match: float) -> list[st
         out.append("syllables")
     if not rare and base.get("distance") and small.get("distance") and small_match < 0.8:
         out.append("distance")
+    if base.get("onset") and small.get("onset"):   # both hear the word start wrongly
+        out.append("onset")
     return out
+
+
+# The check's version: a recording checked by an older one is checked again
+# (from its saved transcript, so only flagged ones are heard anew). 3: onset.
+CHECKED = 3
+# A last listen before a remade recording replaces one that started wrongly.
+LARGE = "mobiuslabsgmbh/faster-whisper-large-v3-turbo"
 
 
 def _whisper(name: str):
@@ -651,7 +700,7 @@ def verify(only: set[str] | None = None) -> int:
     base, small = _whisper("base.en"), None
     m = load_manifest()
     words = {w["key"]: w for w in targets(only)}
-    keys = [k for k in m if k in words and "checked" not in m[k]]
+    keys = [k for k in m if k in words and m[k].get("checked", 0) < CHECKED]
     print(f"{len(keys):,} to check", flush=True)
     t0 = time.time()
     for n, k in enumerate(keys, start=1):
@@ -672,7 +721,7 @@ def verify(only: set[str] | None = None) -> int:
         e.update(res)
         if split_headword(words[k]["word"], heard):
             e["split"] = True
-        e["checked"] = 2
+        e["checked"] = CHECKED
         if n % 200 == 0 or n == len(keys):
             save_manifest(m)
             rate = n / (time.time() - t0)
@@ -690,7 +739,9 @@ def verify(only: set[str] | None = None) -> int:
 
 # Tried in turn for a recording that failed the check: Kokoro's next
 # best-rated American voices, and the first voice a little slower.
-RETRY = [("af_bella", SPEED), ("am_michael", SPEED), (VOICE, 0.8)]
+# af_nicole first: it starts words cleanly where af_heart slips (e-stoop,
+# "keep on" for heap on; audio audits 2026-11-23 and 2026-11-28).
+RETRY = [("af_nicole", SPEED), ("af_bella", SPEED), ("am_michael", SPEED), (VOICE, 0.8)]
 TRUSTED = ("reviewed", "manual")   # IPA a reviewer gave or checked
 
 
@@ -703,7 +754,7 @@ def retry(only: set[str] | None = None) -> int:
     from kokoro_onnx import Kokoro
     kokoro = Kokoro(str(MODEL), str(VOICES))
     tok = kokoro.tokenizer
-    base, small = _whisper("base.en"), _whisper("small.en")
+    base, small, large = _whisper("base.en"), _whisper("small.en"), None
     m = load_manifest()
     words = {w["key"]: w for w in targets(only)}
     keys = [k for k in m if k in words and (only or m[k].get("fail"))]
@@ -723,14 +774,21 @@ def retry(only: set[str] | None = None) -> int:
                 takes.insert(0, (voice_for(ipa_ph), SPEED, ipa_ph, "ipa"))
         for voice, speed, ph, source in takes:
             audio, sr = synth(kokoro, ph, voice, speed)
-            res = judge(w, ph, resample16k(audio, sr), base, small, tok)
+            audio16 = resample16k(audio, sr)
+            res = judge(w, ph, audio16, base, small, tok)
             if res.get("fail"):
                 continue
+            if "onset" in (e.get("fail") or []):   # it started wrongly: the large model must agree it's fixed
+                large = large or _whisper(LARGE)
+                heard_large = hear(large, audio16, beam=5)
+                if onset_slip(w["word"], heard_large, tok):
+                    continue
+                res["heard_large"] = heard_large
             dst = write_hashed(audio, sr, slug(k))
             if e["file"] != f"tts/{dst.name}":
                 (DATA / e["file"]).unlink(missing_ok=True)
             m[k] = {"file": f"tts/{dst.name}", "phonemes": ph, "source": source, "voice": voice,
-                    "speed": speed, "seconds": round(len(audio) / sr, 2), **res, "checked": 2, "retried": True}
+                    "speed": speed, "seconds": round(len(audio) / sr, 2), **res, "checked": CHECKED, "retried": True}
             fixed += 1
             if source != e["source"]:
                 from_ipa.append(w["word"])
