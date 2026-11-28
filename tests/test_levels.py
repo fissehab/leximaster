@@ -63,8 +63,6 @@ def test_level_settings(client):
     client.patch("/api/settings", json={"word_levels": "1"})
     for bad in ("", "0", "6", "1-3", "x"):
         assert client.patch("/api/settings", json={"word_levels": bad}).status_code == 400
-    wotd = client.get("/api/wotd").json()
-    assert wotd["level"] == 1 or wotd["is_custom"]
 
 
 def test_levels_round_trip_export(client):
@@ -78,13 +76,13 @@ def test_levels_round_trip_export(client):
 
 
 def test_word_of_the_day_follows_the_study_focus(client):
-    """Everyday English or the Bible as the focus: the word of the day comes from it."""
+    """Everyday words for everything but a Bible focus, which has its own."""
     every = client.get("/api/wotd").json()
-    day = client.get("/api/wotd", params={"track": "everyday"}).json()
-    from app.common import EVERYDAY_DOMAINS
-    assert set(day["domains"]) & set(EVERYDAY_DOMAINS)
-    assert client.get("/api/wotd", params={"track": "everyday"}).json()["id"] == day["id"]   # kept for the day
-    assert every["id"] == client.get("/api/wotd", params={"track": "nonsense"}).json()["id"]
+    assert client.get("/api/wotd", params={"track": "everyday"}).json()["id"] == every["id"]
+    assert client.get("/api/wotd", params={"track": "nonsense"}).json()["id"] == every["id"]
+    bible = client.get("/api/wotd", params={"track": "bible"}).json()
+    assert "bible" in bible["domains"]
+    assert client.get("/api/wotd", params={"track": "bible"}).json()["id"] == bible["id"]   # kept for the day
 
 
 def test_default_levels_agree_everywhere():

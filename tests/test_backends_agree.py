@@ -34,9 +34,11 @@ def test_the_website_and_the_local_app_agree(client, tmp_path):
     import sys
     sys.path.insert(0, str(ROOT / "tests" / "js"))
     from fixture_site import sample_words
+    from app.daily import daily_kind, skip_words
+    skip = skip_words()
     with db.tx() as c:   # the levels a real build gives, as the website's sample site has them
         for w in sample_words():
-            c.execute("UPDATE words SET level=? WHERE key=?", (w["level"], w["key"]))
+            c.execute("UPDATE words SET level=?, daily=? WHERE key=?", (w["level"], daily_kind(w, skip), w["key"]))
         keys = [r["key"] for r in c.execute("SELECT key FROM words WHERE is_custom=0 ORDER BY key")]
     scenario = {"levels": ["2,3,4", "1,2,3,4,5"], "scopes": SCOPES,
                 "save": [[keys[3], 3], [keys[9], 1]], "list": [keys[12], keys[15]],
@@ -50,7 +52,7 @@ def test_the_website_and_the_local_app_agree(client, tmp_path):
 
     with db.tx() as c:
         id_of = {r["key"]: r["id"] for r in c.execute("SELECT id, key FROM words")}
-    py = {"pools": {}}
+    py = {"pools": {}, "wotd": client.get("/api/wotd").json()["word"]}
     for lv in scenario["levels"]:
         client.patch("/api/settings", json={"word_levels": lv})
         for d in SCOPES:

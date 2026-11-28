@@ -107,6 +107,10 @@ kept unless the word data changed.
 1. **Today** (the home screen): the words you've practiced that are due to come back (**Refresh them**
    opens them in Flashcards; with none due, **Start practicing** opens Practice), the word of the day
    (its name opens the full entry; practice takes it as the first new word that day), and your streak.
+   The word of the day comes from about 4,600 words and phrases of daily communication
+   (`app/daily.py`), taking turns: a phrasal verb, a phrase or idiom, then a single word. Rare,
+   specialist, dated, British-only and crude entries are left out, and so are words everyone knows;
+   `seeds/wotd_skip.txt` blocks any other entry by hand.
 2. **Practice**: nine activities in three groups. **Sound**: Listen (including a spelling test),
    Pronounce, Hard sounds. **Meaning**: Flashcards, Quiz, Matching. **Games**: Word Shooter, Word Rush,
    Type It. Each one has a **Words from** menu with every choice there is: Words to refresh, My words,

@@ -450,17 +450,16 @@ def pool_ids(c: sqlite3.Connection, *, list_id: int | None = None,
 EASIEST_WINDOW = 50   # new words come from the 50 most common unseen ones (or 3 per word asked, if more)
 
 
-def wotd_key(c: sqlite3.Connection, track: str = "") -> str:
-    """The meta key today's word of the day is saved under (per word levels
-    and study focus; static/js/local/server.js wotdKey is the same)."""
-    levels = parse_levels(levels_setting(c)) if track in ("", "everyday") else [1, 2, 3, 4, 5]
-    return (f"wotd:{date.today().isoformat()}" + ("" if len(levels) == 5 else ":" + ",".join(map(str, levels)))
-            + (f":{track}" if track else ""))
+def wotd_key(track: str = "") -> str:
+    """The meta key today's word of the day is saved under: one for everyday
+    words (daily.py), one per Bible focus (static/js/local/server.js wotdKey
+    is the same)."""
+    return f"wotd:{date.today().isoformat()}" + (f":{track}" if track in BIBLE_TRACKS else "")
 
 
 def todays_word(c: sqlite3.Connection) -> int | None:
     """The word of the day the Today page shows, once it has been shown."""
-    row = c.execute("SELECT value FROM meta WHERE key=?", (wotd_key(c),)).fetchone()
+    row = c.execute("SELECT value FROM meta WHERE key=?", (wotd_key(),)).fetchone()
     return int(row["value"]) if row else None
 
 

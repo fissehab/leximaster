@@ -8,7 +8,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { bootServer, fixtureSite } from "./harness.mjs";
 
-const { handle } = await bootServer();
+const { handle, dailyKind } = await bootServer();
 const words = (await handle("GET", "/api/words")).words;
 const keys = new Map(JSON.parse(readFileSync(join(fixtureSite(), "data", "index.json"), "utf8")).words.map(e => [e.i, e.k]));
 const pad = n => String(n).padStart(2, "0");
@@ -91,6 +91,19 @@ test("new words come easiest first", async () => {
 test("settings: no daily-review settings", async () => {
   const s = await handle("GET", "/api/settings");
   assert.ok(!("session_minutes" in s) && !("new_per_day" in s));
+});
+
+test("the word of the day's kinds take turns as in app/daily.py", () => {
+  // Expected values from app.daily.kind_for_day(date.fromisoformat(d).toordinal()).
+  const want = { "2026-11-27": "phrasal_verb", "2026-11-28": "phrase", "2026-11-29": "word",
+                 "2000-02-29": "phrasal_verb", "2031-01-01": "word" };
+  for (const [d, kind] of Object.entries(want)) assert.equal(dailyKind(d), kind, d);
+});
+
+test("the word of the day comes from its pool", async () => {
+  const w = await handle("GET", "/api/wotd");
+  const entry = JSON.parse(readFileSync(join(fixtureSite(), "data", "index.json"), "utf8")).words.find(e => e.i === w.id);
+  assert.ok(entry.y != null, `${w.word} is not in the pool`);
 });
 
 test("today's word is the first new word until it is practiced", async () => {

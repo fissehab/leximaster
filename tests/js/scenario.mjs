@@ -8,7 +8,7 @@ import { bootServer, fixtureSite } from "./harness.mjs";
 const S = JSON.parse(process.argv[2]);
 const { handle } = await bootServer();
 const idOf = new Map(JSON.parse(readFileSync(join(fixtureSite(), "data", "index.json"), "utf8")).words.map(e => [e.k, e.i]));
-const out = { pools: {} };
+const out = { pools: {}, wotd: (await handle("GET", "/api/wotd")).word };
 for (const lv of S.levels) {
   await handle("PATCH", "/api/settings", { word_levels: lv });
   for (const d of S.scopes) out.pools[`${lv}|${d}`] = (await handle("GET", `/api/flashcards?domain=${d}&n=1&shuffle=false`)).pool;

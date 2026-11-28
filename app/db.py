@@ -58,6 +58,7 @@ CREATE TABLE IF NOT EXISTS words (
     data       TEXT NOT NULL,                -- JSON: phonetic, audio, meanings, nuance
     is_custom  INTEGER NOT NULL DEFAULT 0,
     level      INTEGER,                      -- 1 most common .. 5 rare; NULL for your own words
+    daily      TEXT,                         -- word of the day kind (daily.daily_kind); NULL: not in its pool
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE TABLE IF NOT EXISTS user_word (
@@ -168,7 +169,7 @@ def tx():
 # step that turns version N-1 into N, e.g.
 #     2: ["ALTER TABLE srs ADD COLUMN stability REAL"],
 # Steps run inside the startup transaction, so a failed step changes nothing.
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 MIGRATIONS: dict[int, list] = {   # SQL strings, or functions of the connection
     1: [],  # the baseline: the schema as first released (created by SCHEMA)
     2: WORDS_COMPACT,  # filled by init() and on demand (common.compact_heads)
@@ -185,6 +186,10 @@ MIGRATIONS: dict[int, list] = {   # SQL strings, or functions of the connection
     # day replaces a right answer instead of stacking on it (srs.review).
     5: [lambda c: "prev" in {r[1] for r in c.execute("PRAGMA table_info(srs)")}
         or c.execute("ALTER TABLE srs ADD COLUMN prev TEXT")],   # a new database has it
+    # The word of the day's pool (daily.py): the column and a sync to fill it.
+    6: [lambda c: "daily" in {r[1] for r in c.execute("PRAGMA table_info(words)")}
+        or c.execute("ALTER TABLE words ADD COLUMN daily TEXT"),   # a new database has it
+        "DELETE FROM meta WHERE key = 'words_stamp'"],
 }
 
 
@@ -255,7 +260,10 @@ def sync_words(force: bool = False) -> int:
     Word ids stay stable (keyed by `key`), so progress survives rebuilds."""
     if not WORDS_JSON.exists():
         return 0
+    from .daily import SKIP_FILE, daily_kind, skip_words
     stamp = f"{WORDS_JSON.stat().st_mtime_ns}:{WORDS_JSON.stat().st_size}"
+    if SKIP_FILE.exists():   # editing the skip list refreshes the pool
+        stamp += f":{SKIP_FILE.stat().st_mtime_ns}"
     with tx() as c:
         row = c.execute("SELECT value FROM meta WHERE key='words_stamp'").fetchone()
         if row and row["value"] == stamp and not force:
@@ -263,21 +271,24 @@ def sync_words(force: bool = False) -> int:
     with open(WORDS_JSON, encoding="utf-8") as f:
         payload = json.load(f)
     rows = []
+    skip = skip_words()
     for w in payload.get("words", []):
         data = {k: w.get(k) for k in ("phonetic", "audio", "meanings", "nuance", "source",
                                       "synonyms", "antonyms", "etymology", "variant_of",
                                       "conversation", "name_kind", "tts", "also", "forms", "prons")}
         rows.append((w["key"], w["word"], w.get("freq_rank"), w.get("zipf"),
                      json.dumps(w.get("domains", [])), int(bool(w.get("has_audio"))),
-                     int(w.get("nuance") is not None), json.dumps(data, ensure_ascii=False), w.get("level")))
+                     int(w.get("nuance") is not None), json.dumps(data, ensure_ascii=False), w.get("level"),
+                     daily_kind(w, skip)))
     with tx() as c:
         c.executemany(
-            """INSERT INTO words(key, word, freq_rank, zipf, domains, has_audio, enriched, data, level)
-               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """INSERT INTO words(key, word, freq_rank, zipf, domains, has_audio, enriched, data, level, daily)
+               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                ON CONFLICT(key) DO UPDATE SET
                  word=excluded.word, freq_rank=excluded.freq_rank, zipf=excluded.zipf,
                  domains=excluded.domains, has_audio=excluded.has_audio,
-                 enriched=excluded.enriched, data=excluded.data, level=excluded.level
+                 enriched=excluded.enriched, data=excluded.data, level=excluded.level,
+                 daily=excluded.daily
                WHERE words.is_custom = 0""",
             rows,
         )

@@ -10,7 +10,7 @@
 // and the desktop app. See "persistence" for how several open tabs share it.
 
 import { idbDelete, idbEntries, idbGet, idbKeys, idbPut, idbTx } from "./idb.js";
-import { BIBLE_TRACKS, EVERYDAY_DOMAINS, FORM_OF } from "../shared.gen.js";
+import { BIBLE_TRACKS, DAILY_KINDS, EVERYDAY_DOMAINS, FORM_OF } from "../shared.gen.js";
 import { practiceGrade, schedule } from "./srs.js";
 
 const EVERYDAY_SQL = `EXISTS (SELECT 1 FROM json_each(w.domains) WHERE json_each.value IN (${
@@ -25,7 +25,7 @@ CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE words (
   id INTEGER PRIMARY KEY, key TEXT UNIQUE NOT NULL, word TEXT NOT NULL, freq_rank INTEGER, zipf REAL,
   domains TEXT NOT NULL DEFAULT '[]', has_audio INTEGER NOT NULL DEFAULT 0, enriched INTEGER NOT NULL DEFAULT 0,
-  has_conv INTEGER NOT NULL DEFAULT 0, is_custom INTEGER NOT NULL DEFAULT 0, level INTEGER,
+  has_conv INTEGER NOT NULL DEFAULT 0, is_custom INTEGER NOT NULL DEFAULT 0, level INTEGER, daily TEXT,
   created_at TEXT NOT NULL DEFAULT (datetime('now')));
 CREATE TABLE user_word (word_id INTEGER PRIMARY KEY, stars INTEGER NOT NULL DEFAULT 0,
   known INTEGER NOT NULL DEFAULT 0, notes TEXT NOT NULL DEFAULT '', updated_at TEXT NOT NULL DEFAULT (datetime('now')));
@@ -115,13 +115,14 @@ async function boot() {
   const index = await fetchJson("data/index.json");
   OFFLINE_MB = index.offline_mb || null;
   db.exec("BEGIN");
-  const stmt = db.prepare("INSERT INTO words(id, key, word, freq_rank, zipf, domains, has_audio, enriched, has_conv, level) " +
-                          "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
+  const stmt = db.prepare("INSERT INTO words(id, key, word, freq_rank, zipf, domains, has_audio, enriched, has_conv, level, daily) " +
+                          "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
   index.words.forEach((w, i) => {
     const id = w.i ?? i + 1;   // build_site's lasting id (older builds: the position)
     INDEX.set(id, w);
     stmt.run([id, w.k, w.w, w.f ?? null, w.z ?? null, JSON.stringify(w.d || []), w.a ? 1 : 0, w.e ? 1 : 0, w.c ? 1 : 0,
-              w.l ?? 5]);   // the index leaves out level 5
+              w.l ?? 5,   // the index leaves out level 5
+              w.y != null ? DAILY_KINDS[w.y] ?? null : null]);   // the word of the day's pool (app/daily.py)
   });
   stmt.free();
   db.exec("COMMIT");
@@ -570,10 +571,18 @@ const choice = a => a[Math.floor(Math.random() * a.length)];
 //    missed lately (a miss counts fully for a month, then fades).
 // Due words lead the list (a quiz builds its questions from the front).
 const EASIEST_WINDOW = 50;
-// The meta key today's word of the day is saved under (app/common.py wotd_key).
+// The meta key today's word of the day is saved under (app/common.py wotd_key):
+// one for everyday words, one per Bible focus.
 function wotdKey(track = "") {
-  const levels = track === "" || track === "everyday" ? parseLevels(levelsSetting()) : [1, 2, 3, 4, 5];
-  return `wotd:${todayIso()}` + (levels.length === 5 ? "" : ":" + levels.join(",")) + (track ? `:${track}` : "");
+  return `wotd:${todayIso()}` + (BIBLE_TRACKS.includes(track) ? `:${track}` : "");
+}
+
+// Today's kind of word of the day: the days take turns (app/daily.py
+// kind_for_day, counting days as Python's date.toordinal does).
+export function dailyKind(iso = todayIso()) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const ordinal = Date.UTC(y, m - 1, d) / 86400000 + 719163;   // date(1970, 1, 1).toordinal()
+  return DAILY_KINDS[ordinal % DAILY_KINDS.length];
 }
 
 // The word of the day the Today page shows, once it has been shown.
@@ -745,27 +754,27 @@ async function deleteCustomWord(id) {
 
 async function wordOfTheDay(q = {}) {
   const today = todayIso();
-  const track = ["everyday", ...BIBLE_TRACKS].includes(q.track) ? q.track : "";   // see app/api/words.py
-  const levels = track === "" || track === "everyday" ? parseLevels(levelsSetting()) : [1, 2, 3, 4, 5];
+  // Everyday words and phrases (app/daily.py), the kinds taking turns; a
+  // Bible focus has its own (app/api/words.py).
+  const track = BIBLE_TRACKS.includes(q.track) ? q.track : "";
   const todayKey = wotdKey(track);
-  const scope = trackClause(track || "core");
   const saved = get("SELECT value FROM meta WHERE key=?", [todayKey]);
   if (saved && get("SELECT 1 AS x FROM words WHERE id=?", [Number(saved.value)])) return full(fetchWord(Number(saved.value)));
-  let base = "SELECT w.id FROM words w LEFT JOIN user_word u ON u.word_id = w.id LEFT JOIN srs s ON s.word_id = w.id " +
-               `WHERE COALESCE(u.known, 0) = 0 AND s.word_id IS NULL AND w.is_custom = 0 AND NOT ${REFERENCE_SQL} AND ${scope} `;
-  let ids = [];
-  const tries = ["AND w.enriched = 1 AND w.zipf < 3.5",
-                 `AND w.zipf < 3.3 AND w.domains NOT IN ('["academic"]', '["professional"]')`, ""];
-  if (levels.length < 5) {   // from the chosen levels, the hardest first (app/api/words.py)
-    base = "SELECT w.id FROM words w LEFT JOIN user_word u ON u.word_id = w.id LEFT JOIN srs s ON s.word_id = w.id " +
-            `WHERE COALESCE(u.known, 0) = 0 AND s.word_id IS NULL AND w.is_custom = 0 AND NOT ${REFERENCE_SQL} AND NOT ${NAMES_ONLY_SQL} ` +
-            (track ? `AND ${scope} ` : "");
-    const chosen = levels.join(",");
-    tries.unshift(`AND w.enriched = 1 AND w.level = ${levels[levels.length - 1]}`,
-                  `AND w.enriched = 1 AND w.level IN (${chosen})`, `AND w.level IN (${chosen})`);
+  const base = "SELECT w.id FROM words w LEFT JOIN user_word u ON u.word_id = w.id LEFT JOIN srs s ON s.word_id = w.id " +
+               `WHERE COALESCE(u.known, 0) = 0 AND s.word_id IS NULL AND w.is_custom = 0 AND NOT ${REFERENCE_SQL} `;
+  let tries;
+  if (track) {
+    const scope = `AND ${trackClause(track)} `;
+    tries = ["AND w.enriched = 1 AND w.zipf < 3.5",
+             `AND w.zipf < 3.3 AND w.domains NOT IN ('["academic"]', '["professional"]')`, ""].map(x => [scope + x, []]);
+  } else {   // today's kind first, then the others
+    const first = DAILY_KINDS.indexOf(dailyKind(today));
+    tries = [...DAILY_KINDS.slice(first), ...DAILY_KINDS.slice(0, first)].map(kind => ["AND w.daily = ?", [kind]]);
+    tries.push(["AND w.enriched = 1", []]);
   }
-  for (const extra of tries) {
-    ids = all(base + extra + " ORDER BY w.id").map(r => r.id);
+  let ids = [];
+  for (const [extra, params] of tries) {
+    ids = all(base + extra + " ORDER BY w.id", params).map(r => r.id);
     if (ids.length) break;
   }
   if (!ids.length) ids = all("SELECT id FROM words ORDER BY id").map(r => r.id);

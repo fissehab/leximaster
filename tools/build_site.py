@@ -31,6 +31,7 @@ from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from app.daily import KINDS, daily_kind, skip_words  # noqa: E402
 from app.common import GLOSS_SHARDS, core_definition, gloss_key, gloss_shard, mentions, quiz_synonyms  # noqa: E402
 from app.main import content_security_policy, inline_script_hashes  # noqa: E402
 
@@ -186,6 +187,7 @@ def word_ids(words: list[dict], path: Path = IDS) -> dict[str, int]:
 def build_data(words: list[dict], media: dict[str, tuple[str, Path]]) -> tuple[int, int]:
     index, shards = [], {i: {} for i in range(SHARDS)}
     ids = word_ids(words)
+    skip = skip_words()
     for w in words:
         data = slim({k: w.get(k) for k in DETAIL_FIELDS if w.get(k) not in (None, "", [])})
         if data.get("prons"):
@@ -216,6 +218,8 @@ def build_data(words: list[dict], media: dict[str, tuple[str, Path]]) -> tuple[i
             entry["nk"] = w["name_kind"]
         if w.get("level", 5) != 5:                 # the site reads a missing level as 5
             entry["l"] = w["level"]
+        if kind := daily_kind(w, skip):           # the word of the day's pool (app/daily.py)
+            entry["y"] = KINDS.index(kind)
         if syn := quiz_synonyms(w):
             entry["sy"] = syn
         index.append(entry)

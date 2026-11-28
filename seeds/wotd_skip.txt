@@ -1,0 +1,35 @@
+# Never the word of the day (app/daily.py). One headword per line; # starts
+# a comment. Add any word that slips into the pool and shouldn't be there.
+
+# crude or rude
+screw it
+screwup
+poop
+wuss
+upside the head
+screw with
+for the hell of it
+from hell
+hell no
+hell on earth
+hell to pay
+living hell
+to hell and back
+to hell with
+# dated
+put upon
+housewife
+# too basic
+wake up
+go out
+go away
+get ready
+say goodbye
+# news or military words filed under small talk
+turret
+platoon
+parliamentary
+congressional
+# not really vocabulary
+eighteenth
+baking
