@@ -3552,5 +3552,86 @@
    "biblical_note": "",
    "traditions": []
   }
+ },
+ {
+  "word": "pluck up the courage",
+  "domains": [
+   "idioms"
+  ],
+  "phonetic": "/ˌplʌk ˌʌp ðə ˈkɝɪdʒ/",
+  "meanings": [
+   {
+    "pos": "phrase",
+    "senses": [
+     "To make yourself brave enough to do something difficult, embarrassing or frightening (often followed by \"to\" and a verb)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "asking someone out",
+    "text": "So did you ask him out? — I finally plucked up the courage last night."
+   },
+   {
+    "sense": "at work",
+    "text": "I want to tell my boss I'm overloaded, but I can't pluck up the courage."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "phrase",
+    "definition": "To get brave enough to do something you have been afraid to do."
+   },
+   "pronunciation": {
+    "ipa": "/ˌplʌk ˌʌp ðə ˈkɝɪdʒ/",
+    "respelling": "pluhk up thuh KUR-ij",
+    "tip": "The main stress is on COUR: pluck up the COUR-age. \"Pluck up\" links: pluh-kup. Courage is KUR-ij, not cou-RAGE."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral"
+   ],
+   "connotation": "Positive and sympathetic: it admits the fear and celebrates getting past it.",
+   "usage_note": "Usually followed by \"to\" + verb: \"pluck up the courage to ask / say / call\". Common with \"finally\", \"couldn't\", \"never\" and \"try to\". \"Nerve\" can replace \"courage\" (pluck up the nerve), and Americans also say \"work up the courage\" or \"get up the nerve\" with the same meaning.",
+   "word_family": [
+    "plucked up the courage (past)",
+    "plucking up the courage (-ing)",
+    "pluck up (phrasal verb)",
+    "plucky (brave)"
+   ],
+   "distinctions": [
+    {
+     "vs": "work up the courage",
+     "note": "Same meaning, but suggests slowly building courage over time."
+    },
+    {
+     "vs": "take courage",
+     "note": "\"Take courage\" is to feel encouraged (\"Take courage, the worst is over\"); it is not about one brave act."
+    }
+   ],
+   "antonyms": [
+    "lose your nerve",
+    "chicken out"
+   ],
+   "collocations": [
+    "finally pluck up the courage",
+    "pluck up the courage to ask",
+    "couldn't pluck up the courage",
+    "pluck up enough courage"
+   ],
+   "examples": {
+    "everyday": "He finally plucked up the courage to ask her to dance.",
+    "professional": "It took me a month to pluck up the courage to ask for a raise, and I got it.",
+    "analytical": "Interviewees often waited years before they plucked up the courage to report the abuse."
+   },
+   "analogy": "Like the moment you jump into a cold pool after standing on the edge for ages.",
+   "etymology": "From pluck up (to pull up, gather) + courage; \"pluck up (one's) heart/spirit\" is found from the 1500s.",
+   "common_mistakes": [
+    "Saying \"pick up the courage\"; the verb is pluck (or work, get, muster): pluck up the courage.",
+    "Stressing courage on the second syllable; it's KUR-ij."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
  }
 ]

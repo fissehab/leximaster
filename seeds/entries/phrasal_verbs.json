@@ -1176,5 +1176,92 @@
    "biblical_note": "",
    "traditions": []
   }
+ },
+ {
+  "word": "pluck up",
+  "domains": [
+   "phrasal_verbs"
+  ],
+  "phonetic": "/ˌplʌk ˈʌp/",
+  "meanings": [
+   {
+    "pos": "phrasal verb",
+    "senses": [
+     "To make yourself brave enough to do something difficult or frightening; used with courage, nerve or the courage to: \"pluck up the courage to ask\".",
+     "(dated) To pull something up or out, such as a plant by its roots."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "courage",
+    "text": "Did you ever pluck up the nerve to ask for a raise? — Not yet. Maybe next week."
+   },
+   {
+    "sense": "courage",
+    "text": "I finally plucked up the courage to call her, and she said yes!"
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "phrasal verb",
+    "definition": "To find enough courage to do something you were afraid to do."
+   },
+   "pronunciation": {
+    "ipa": "/ˌplʌk ˈʌp/",
+    "respelling": "pluhk UP",
+    "tip": "Stress UP: pluck UP. The k links into \"up\": pluh-KUP. Pluck rhymes with luck."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral"
+   ],
+   "connotation": "Positive and a little warm: it suggests a small personal victory over shyness or fear.",
+   "usage_note": "Almost always with courage or nerve as the object: \"pluck up the courage (to do something)\", \"pluck up the nerve\". It often comes after \"finally\", \"couldn't\" or \"try to\": \"I couldn't pluck up the courage to tell him.\" The plain meaning (pulling up a plant) is rare and old-fashioned; say \"pull up\".",
+   "word_family": [
+    "plucked up (past)",
+    "plucking up (-ing)",
+    "pluck (noun: courage)",
+    "plucky (brave)"
+   ],
+   "distinctions": [
+    {
+     "vs": "muster up",
+     "note": "\"Muster up\" the courage means the same but sounds a little more formal; muster also goes with strength and support."
+    },
+    {
+     "vs": "work up",
+     "note": "\"Work up the courage\" suggests it takes time, building yourself up step by step; \"pluck up\" is the moment you find it."
+    },
+    {
+     "vs": "buck up",
+     "note": "\"Buck up\" means to cheer up or become more cheerful, not to find courage for one act."
+    }
+   ],
+   "antonyms": [
+    "lose your nerve",
+    "chicken out"
+   ],
+   "collocations": [
+    "pluck up the courage",
+    "pluck up the nerve",
+    "finally pluck up",
+    "couldn't pluck up the courage",
+    "pluck up enough courage"
+   ],
+   "examples": {
+    "everyday": "It took me three weeks to pluck up the courage to talk to my new neighbor.",
+    "professional": "She plucked up the nerve to disagree with the director in the meeting, and he thanked her for it.",
+    "analytical": "Many survey respondents said they wanted to report the problem but never plucked up the courage to do so."
+   },
+   "analogy": "Like plucking a single feather: one quick, brave pull.",
+   "etymology": "From pluck (Old English pluccian, to pull off) + up. Pluck has also meant courage since the 1700s, from the heart and other organs (\"pluck\") of an animal, thought of as the seat of courage.",
+   "common_mistakes": [
+    "Leaving out the object: not \"I plucked up and asked her\" but \"I plucked up the courage and asked her\".",
+    "Using \"pluck up\" for lifting an object off the floor; say \"pick up\"."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
  }
 ]
