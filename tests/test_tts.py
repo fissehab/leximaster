@@ -209,3 +209,30 @@ def test_the_check_flags_a_word_started_wrongly():
     assert tts.onset_slip("heap on", "Keep on going.", r) == ""    # not the same words
     assert tts.failures({"onset": "heap→keep"}, {"onset": "heap→keep"}, False, 0.67) == ["onset"]
     assert tts.failures({"onset": "heap→keep"}, {}, False, 1.0) == []   # the larger model must agree
+
+
+def _clip(hiss_ms: int):
+    """A voiced vowel (a 200 Hz buzz) then `hiss_ms` of noise above 4 kHz."""
+    import numpy as np
+    sr, rng = 16000, np.random.default_rng(0)
+    t = np.arange(int(sr * 0.4)) / sr
+    vowel = 0.3 * np.sign(np.sin(2 * np.pi * 200 * t)) * np.hanning(len(t)) ** 0.2
+    noise = np.diff(rng.normal(0, 0.05, int(sr * hiss_ms / 1000) + 1))   # differenced: mostly high
+    return np.concatenate([np.zeros(1600), vowel, np.zeros(800), noise, np.zeros(1600)]).astype(np.float32)
+
+
+def test_the_check_hears_a_hiss_added_at_the_end():
+    assert tts.tail_hiss(_clip(100)) >= 80 and tts.tail_hiss(_clip(0)) == 0
+    assert tts.stray_hiss("pˈɪk ɪɾ ˈʌp.", _clip(100)) >= tts.HISS_MS   # "pick it up" as "...ups"
+    assert tts.stray_hiss("pˈɪk ɪɾ ˈʌp.", _clip(0)) == 0
+    assert tts.stray_hiss("bˈʌs.", _clip(100)) == 0                   # bus: the hiss is the s
+    assert tts.stray_hiss("ɹˈɪsk.", _clip(100)) == 0                  # risk: it's the s before the k
+    assert tts.stray_hiss("ɹˈɪŋk.", _clip(50)) == 0                   # a k may be released with some noise
+    assert tts.stray_hiss("ɹˈɪŋk.", _clip(120)) >= tts.HISS_K_MS
+
+
+def test_the_end_hiss_fails_a_recording_whatever_whisper_hears():
+    w = {"word": "pick it up", "zipf": 4.0}
+    res = tts.judge(w, "pˈɪk ɪɾ ˈʌp.", _clip(100), None, None, Tokenizer(), heard="Pick it up.")
+    assert res["fail"] == ["hiss"] and res["hiss"] >= tts.HISS_MS
+    assert "fail" not in tts.judge(w, "pˈɪk ɪɾ ˈʌp.", _clip(0), None, None, Tokenizer(), heard="Pick it up.")

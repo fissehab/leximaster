@@ -189,6 +189,8 @@ FROM_IPA: set[str] = {
     # assist"); right from the IPA by Whisper large-v3-turbo (2026-11-28).
     "am", "bone-chilling", "cease and desist", "ex-con", "house-train", "house-trained", "island-hop",
     "mayoral", "pulse-pounding", "sharia",
+    # Ended with a hiss read from the text ("all-ins"); clean from the IPA (2026-11-30).
+    "all-in", "glimmer of hope", "look up and down", "rock and roll", "up the creek",
 }
 
 
@@ -639,6 +641,53 @@ def onset_slip(word: str, heard: str, tokenizer) -> str:
     return ""
 
 
+# af_heart sometimes ends a word with a hiss like an added s ("pick it up"
+# as "pick it ups", "airman", "blip"): ~100 ms of noise centred near 5 kHz
+# after the last voiced sound, which Whisper writes down as the word itself.
+# A word ending in one of these sounds has no hiss to make, so one longer
+# than HISS_MS is a fault; a final k is released with a little more noise
+# (HISS_K_MS), and a stop after s, f or th (risk, wasp) follows a real hiss.
+# af_nicole says 116 of 119 such words cleanly (audio audit 2026-11-30).
+NO_HISS = set("iɪnlɚŋmpɹəʊuɡbɜɔɑɛʌæɐk")
+HISS_MS, HISS_K_MS = 60, 90
+
+
+def tail_hiss(audio16) -> int:
+    """Milliseconds of hiss (a 25 ms frame at least 4% as loud as the
+    loudest, with most of its energy above 4 kHz) after the last voiced
+    frame (12% as loud as the loudest, centred below 2.5 kHz)."""
+    import numpy as np
+    sr, hop, win = 16000, 160, 400
+    a = np.asarray(audio16, dtype=np.float32)
+    if len(a) < win:
+        return 0
+    idx = np.arange(0, len(a) - win, hop)[:, None] + np.arange(win)
+    f = a[idx]
+    rms = np.sqrt((f ** 2).mean(axis=1))
+    sp = np.abs(np.fft.rfft(f * np.hanning(win), axis=1))
+    freq = np.fft.rfftfreq(win, 1 / sr)
+    total = sp.sum(axis=1) + 1e-12
+    centre, high = (sp * freq).sum(axis=1) / total, sp[:, freq > 4000].sum(axis=1) / total
+    peak = rms.max()
+    voiced = np.nonzero((rms > 0.12 * peak) & (centre < 2500))[0]
+    if not len(voiced) or peak <= 0:
+        return 0
+    tail = slice(voiced[-1] + 1, None)
+    return int(((rms[tail] > 0.04 * peak) & (high[tail] > 0.45)).sum()) * hop * 1000 // sr
+
+
+def stray_hiss(ph: str, audio16) -> int:
+    """The hiss (ms) at the end of a recording of `ph` that ends in a sound
+    making none (NO_HISS), or 0 when there is none or it belongs there."""
+    core = re.sub(r"[ˈˌː.!?,…\s]+$", "", ph)
+    if not core or core[-1] not in NO_HISS:
+        return 0
+    if core[-1] in "pbk" and core[-2:-1] in ("s", "z", "ʃ", "f", "θ"):
+        return 0
+    ms = tail_hiss(audio16)
+    return ms if ms >= (HISS_K_MS if core[-1] == "k" else HISS_MS) else 0
+
+
 def failures(base: dict, small: dict, rare: bool, small_match: float) -> list[str]:
     """A fault counts only when a second, larger model (small.en) hears the
     same one: the same added s, syllables missing or added the same way, or
@@ -658,8 +707,9 @@ def failures(base: dict, small: dict, rare: bool, small_match: float) -> list[st
 
 
 # The check's version: a recording checked by an older one is checked again
-# (from its saved transcript, so only flagged ones are heard anew). 3: onset.
-CHECKED = 3
+# (from its saved transcript, so only flagged ones are heard anew). 3: onset;
+# 4: a hiss at the end (stray_hiss).
+CHECKED = 4
 # A last listen before a remade recording replaces one that started wrongly.
 LARGE = "mobiuslabsgmbh/faster-whisper-large-v3-turbo"
 
@@ -687,7 +737,18 @@ def judge(w: dict, ph: str, audio16, base_model, small_model, tokenizer, heard: 
         fail = failures(f, flags(w["word"], ph, small, tokenizer), is_rare(w), similar(small, w["word"]))
         if fail:
             out["fail"] = fail
+    if hiss := stray_hiss(ph, audio16):   # an s added at the end, which no transcript shows
+        out["hiss"] = hiss
+        out["fail"] = out.get("fail", []) + ["hiss"]
     return out
+
+
+def _hiss_of(item: tuple[str, str]) -> tuple[str, int]:
+    file, ph = item
+    try:
+        return file, stray_hiss(ph, audio16k(DATA / file))
+    except subprocess.CalledProcessError:
+        return file, 0
 
 
 def verify(only: set[str] | None = None) -> int:
@@ -702,6 +763,11 @@ def verify(only: set[str] | None = None) -> int:
     words = {w["key"]: w for w in targets(only)}
     keys = [k for k in m if k in words and m[k].get("checked", 0) < CHECKED]
     print(f"{len(keys):,} to check", flush=True)
+    # The end-of-word hiss is measured, not heard: every clip is decoded, in parallel.
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor() as pool:
+        hiss = dict(pool.map(_hiss_of, [(m[k]["file"], m[k]["phonemes"]) for k in keys], chunksize=50))
+    print(f"  {sum(1 for v in hiss.values() if v):,} end with a hiss", flush=True)
     t0 = time.time()
     for n, k in enumerate(keys, start=1):
         e = m[k]
@@ -716,9 +782,16 @@ def verify(only: set[str] | None = None) -> int:
             res = judge(words[k], e["phonemes"], audio, base, small, tokenizer, heard)
         else:
             res = {"heard": heard, "match": round(similar(heard, words[k]["word"]), 2)}
-        for f in ("flags", "heard_small", "fail", "split"):
+        for f in ("flags", "heard_small", "fail", "split", "hiss"):
             e.pop(f, None)
         e.update(res)
+        if e.get("kept_after_review"):   # heard and kept over every remake: a transcript's fault stands down
+            e.pop("fail", None)
+        if hiss.get(e["file"]) and "hiss" not in e.get("fail", []):
+            e["hiss"] = hiss[e["file"]]
+            e["fail"] = e.get("fail", []) + ["hiss"]
+        if not e.get("fail"):
+            e.pop("fail", None)
         if split_headword(words[k]["word"], heard):
             e["split"] = True
         e["checked"] = CHECKED
@@ -733,7 +806,7 @@ def verify(only: set[str] | None = None) -> int:
     print(f"{len(done):,} checked: {len(flagged):,} flagged by base.en, {len(failed):,} failed "
           f"({len(failed) / max(len(done), 1):.1%})", flush=True)
     for k in failed[:60]:
-        print(f"  {words[k]['word']} → {m[k]['heard']} / {m[k]['heard_small']}  {m[k]['fail']}", flush=True)
+        print(f"  {words[k]['word']} → {m[k]['heard']} / {m[k].get('heard_small', '')}  {m[k]['fail']}", flush=True)
     return 0
 
 
