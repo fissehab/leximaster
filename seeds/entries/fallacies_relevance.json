@@ -1,0 +1,1509 @@
+[
+ {
+  "word": "logical fallacy",
+  "domains": [
+   "logic",
+   "philosophy"
+  ],
+  "phonetic": "/ˌlɑdʒɪkəl ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A mistake in reasoning that makes an argument unsound or invalid, even though it may sound convincing.",
+     "A specific, named pattern of bad reasoning, such as the straw man, ad hominem, slippery slope or false dilemma."
+    ]
+   }
+  ],
+  "etymology": "From *logical* + *fallacy*; fallacy is from Latin *fallacia* \"deceit, trick,\" from *fallere* \"to deceive.\"",
+  "conversation": [
+   {
+    "sense": "pointing out bad reasoning",
+    "text": "Everybody's buying this phone, so it must be the best one. — That's a logical fallacy. Popular doesn't mean best."
+   },
+   {
+    "sense": "in a debate class",
+    "text": "How many logical fallacies did you spot in that speech? — At least three: a straw man, a red herring and a slippery slope."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "A common mistake in reasoning that makes an argument look stronger than it really is."
+   },
+   "pronunciation": {
+    "ipa": "/ˌlɑdʒɪkəl ˈfæləsi/",
+    "respelling": "lah-jih-kul FAL-uh-see",
+    "tip": "The main stress is on FAL: logical FAL-uh-see. Logical starts with LAH, like \"lot,\" and the g is soft (j). Fallacy has three syllables: FAL-uh-see."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Critical: calling something a logical fallacy says the reasoning is broken, not just that you disagree.",
+   "usage_note": "Fallacies come in two big families. Formal fallacies are errors in an argument's structure, such as affirming the consequent or denying the antecedent: the conclusion doesn't follow, whatever the facts. Informal fallacies are errors of content and relevance, and they are the ones you hear every day. The main groups are: attacking the person instead of the argument (ad hominem, tu quoque, guilt by association, poisoning the well); misrepresenting or dodging the point (straw man, red herring, whataboutism, moving the goalposts, Gish gallop); appeals that replace evidence (appeal to authority, emotion, fear, pity, popularity, tradition, novelty, nature or consequences); bad cause and effect (false cause, post hoc ergo propter hoc, single cause fallacy, slippery slope); bad generalizing and bad evidence (hasty generalization, cherry-picking, Texas sharpshooter fallacy, no true Scotsman); and tricks of wording and choice (equivocation, loaded question, false dilemma, begging the question). A fallacious argument can still have a true conclusion; it just doesn't prove it (assuming otherwise is the fallacy fallacy).",
+   "word_family": [
+    "fallacy (noun)",
+    "fallacious (adjective)",
+    "fallaciously (adverb)"
+   ],
+   "distinctions": [
+    {
+     "vs": "fallacy",
+     "note": "In everyday English a fallacy can also be a false belief (\"the fallacy that money buys happiness\"); a logical fallacy is always about the reasoning in an argument."
+    },
+    {
+     "vs": "cognitive bias",
+     "note": "A cognitive bias is a habit of the mind (confirmation bias); a logical fallacy is a flaw in an argument. Biases often lead people into fallacies."
+    }
+   ],
+   "antonyms": [
+    "sound argument",
+    "valid argument"
+   ],
+   "collocations": [
+    "commit a logical fallacy",
+    "spot a logical fallacy",
+    "a classic logical fallacy",
+    "common logical fallacies",
+    "rely on a logical fallacy"
+   ],
+   "examples": {
+    "everyday": "My uncle says global warming can't be real because it snowed in April, which is a logical fallacy: one cold day doesn't tell you about a long-term trend.",
+    "professional": "Before the pitch, we checked the slides for logical fallacies, like treating two good months as proof the product will grow forever.",
+    "analytical": "Identifying a logical fallacy shows that the argument fails to support its conclusion; it does not show that the conclusion itself is false."
+   },
+   "analogy": "A logical fallacy is like a bridge with a missing plank: it may look fine from a distance, but it won't carry you safely to the other side.",
+   "etymology": "Fallacy comes from Latin fallacia, \"a trick,\" from fallere, \"to deceive\" (the root of false). Aristotle's Sophistical Refutations gave the first list of fallacies.",
+   "common_mistakes": [
+    "Using \"logical fallacy\" for any statement you think is false; a fallacy is a flaw in reasoning, not a wrong fact.",
+    "Assuming a conclusion is false because the argument for it contains a fallacy (the fallacy fallacy).",
+    "Saying \"fal-LAY-see\"; the stress is on the first syllable: FAL-uh-see."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "appeal to fear",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/əˌpil tə ˈfɪɹ/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A fallacy that tries to win support for a claim by making people afraid of what will happen if they reject it, instead of giving evidence that the claim is true (Latin: argumentum ad metum)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a sales pitch",
+    "text": "If you don't buy the extended warranty, you'll be sorry when it breaks. — That's an appeal to fear. How often do these actually break?"
+   },
+   {
+    "sense": "politics",
+    "text": "His whole ad was scary music and the words \"Can you afford to wait?\" — Classic appeal to fear. Not one fact about the plan."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Trying to persuade people by scaring them about what will happen, rather than showing that you are right."
+   },
+   "pronunciation": {
+    "ipa": "/əˌpil tə ˈfɪɹ/",
+    "respelling": "uh-peel tuh FEER",
+    "tip": "Stress FEAR. Appeal is uh-PEEL, and \"to\" shrinks to \"tuh\": uh-peel-tuh-FEER."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Negative: it suggests manipulation, scaring people so they stop thinking.",
+   "usage_note": "Also called fearmongering or scare tactics in everyday talk. Warning about a real danger is not a fallacy: \"Wear a seat belt; crashes kill\" is backed by evidence. It becomes an appeal to fear when the fear is exaggerated or invented, or when it takes the place of evidence for an unrelated claim. A threat (\"agree or you're fired\") is the related appeal to force, ad baculum.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "ad baculum",
+     "note": "Ad baculum (appeal to force) is a threat from the speaker: do this or I'll hurt you. An appeal to fear points to some frightening outcome, often vague, to push a conclusion."
+    },
+    {
+     "vs": "appeal to emotion",
+     "note": "Appeal to emotion is the general category; the appeal to fear is one kind of it, along with the appeals to pity, flattery and spite."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "rely on an appeal to fear",
+    "a classic appeal to fear",
+    "an appeal to fear and prejudice",
+    "use fear as an argument"
+   ],
+   "examples": {
+    "everyday": "The email said my account would be deleted in one hour unless I clicked the link, a typical appeal to fear used by scammers.",
+    "professional": "The vendor's pitch was mostly an appeal to fear: lots of talk about hackers and lawsuits, but no data showing their software would prevent either.",
+    "analytical": "An appeal to fear is fallacious when the feared outcome is unlikely or irrelevant, since the strength of an emotion is no evidence for the truth of a claim."
+   },
+   "analogy": "An appeal to fear is like a salesman who shouts \"Fire!\" so you'll run toward his exit, without checking whether there's any smoke.",
+   "etymology": "A translation of Latin argumentum ad metum, \"argument to fear.\"",
+   "common_mistakes": [
+    "Calling every warning an appeal to fear; a well-supported warning about a real risk is good reasoning.",
+    "Confusing it with ad baculum, which is a direct threat of force or punishment."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "appeal to pity",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/əˌpil tə ˈpɪti/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A fallacy that tries to win agreement by making people feel sorry for someone, when that sympathy has nothing to do with whether the claim is true (Latin: argumentum ad misericordiam)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a grade complaint",
+    "text": "I deserve an A. I studied all weekend and I'll lose my scholarship! — I'm sorry, but that's an appeal to pity. The grade is for the answers on the test."
+   },
+   {
+    "sense": "at work",
+    "text": "We can't cut his project; he's worked so hard on it. — I know, but that's an appeal to pity. Is the project working or not?"
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Trying to win an argument by making people feel sorry for someone, instead of giving relevant reasons."
+   },
+   "pronunciation": {
+    "ipa": "/əˌpil tə ˈpɪti/",
+    "respelling": "uh-peel tuh PIT-ee",
+    "tip": "Stress PIT: uh-peel-tuh-PIT-ee. In American English the t in pity is a quick flap, almost like a soft d: PID-ee."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Negative: it suggests someone is using sympathy to avoid the real question.",
+   "usage_note": "Sympathy is sometimes relevant: a judge may consider hardship when choosing a sentence, and a charity may rightly describe suffering when asking for money. The fallacy is using pity to decide a question it has no bearing on, such as whether someone is guilty, whether a claim is true or whether work meets a standard.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "appeal to emotion",
+     "note": "Appeal to emotion is the broad category; the appeal to pity uses one emotion in particular: sympathy."
+    },
+    {
+     "vs": "special pleading",
+     "note": "Special pleading asks for an exception to a rule without a good reason; an appeal to pity often supplies the emotional reason for such an exception."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "make an appeal to pity",
+    "nothing but an appeal to pity",
+    "a shameless appeal to pity",
+    "fall for an appeal to pity"
+   ],
+   "examples": {
+    "everyday": "His excuse for being late again was a long appeal to pity about his terrible week, but it didn't explain why he hadn't called.",
+    "professional": "The defense lawyer's closing was an appeal to pity, focusing on the defendant's hard childhood rather than the evidence about the night of the crime.",
+    "analytical": "An appeal to pity is fallacious because a person's suffering, however real, does not make a claim about their conduct more or less likely to be true."
+   },
+   "analogy": "An appeal to pity is like asking the referee to call a goal because the losing team looks so sad; the feeling is real, but it isn't about whether the ball went in.",
+   "etymology": "A translation of Latin argumentum ad misericordiam, \"argument to pity,\" from misericordia, \"compassion.\"",
+   "common_mistakes": [
+    "Treating every mention of hardship as a fallacy; hardship can be relevant to questions of mercy, need or fairness.",
+    "Writing \"appeal for pity\"; the name of the fallacy is \"appeal to pity.\""
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "bandwagon fallacy",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌbændwæɡən ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of arguing that something is true, good or right because many people believe it or do it; also called appeal to popularity or argumentum ad populum."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a parent and a teenager",
+    "text": "But everyone at school has one! — That's the bandwagon fallacy, and it didn't work when I was your age either."
+   },
+   {
+    "sense": "investing",
+    "text": "Half the office bought this coin, so it has to go up. — That's the bandwagon fallacy. Lots of people buying doesn't make it a good investment."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking something must be true or good just because it is popular."
+   },
+   "pronunciation": {
+    "ipa": "/ˌbændwæɡən ˈfæləsi/",
+    "respelling": "band-wag-un FAL-uh-see",
+    "tip": "Stress BAND in bandwagon and FAL in fallacy. The second a in wagon is weak: WAG-un, not wa-GON."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Negative: it implies people are following the crowd instead of thinking.",
+   "usage_note": "Ads use it constantly: \"America's best-selling truck,\" \"join millions of happy customers.\" Popularity can be weak evidence of quality (many diners picked this restaurant), but it can't settle questions of fact or morality; whole populations have believed false things. The phrase comes from \"jump on the bandwagon,\" to join something because it's popular.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "appeal to authority",
+     "note": "The bandwagon fallacy relies on how many people believe something; the appeal to authority relies on who believes it."
+    },
+    {
+     "vs": "appeal to tradition",
+     "note": "The bandwagon fallacy says \"everyone does it now\"; the appeal to tradition says \"we've always done it.\""
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "fall for the bandwagon fallacy",
+    "a textbook bandwagon fallacy",
+    "commit the bandwagon fallacy",
+    "an example of the bandwagon fallacy"
+   ],
+   "examples": {
+    "everyday": "The ad says \"Nine out of ten families choose us,\" which is just the bandwagon fallacy dressed up as a statistic.",
+    "professional": "\"Every competitor is adding AI to their product\" is the bandwagon fallacy unless someone can show our customers actually need it.",
+    "analytical": "The bandwagon fallacy confuses the number of people who hold a belief with the evidence for it; consensus matters only when it reflects independent judgment by informed people."
+   },
+   "analogy": "The bandwagon fallacy is like following the longest line at the airport because it's long, without checking whether it goes to your gate.",
+   "etymology": "From \"jump on the bandwagon\" (a 19th-century American wagon that carried a band in parades; politicians rode it to attract crowds) + fallacy. The Latin name is argumentum ad populum, \"argument to the people.\"",
+   "common_mistakes": [
+    "Treating any reference to popularity as a fallacy; popularity can be fair evidence of something like taste or convenience.",
+    "Confusing it with scientific consensus, which rests on evidence that experts have checked, not on popularity."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "appeal to tradition",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/əˌpil tə tɹəˈdɪʃən/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of arguing that something is right or better simply because it has been done or believed for a long time (Latin: argumentum ad antiquitatem)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "at work",
+    "text": "Why do we still print every report? — Because we've always done it that way. — That's an appeal to tradition, not a reason."
+   },
+   {
+    "sense": "family holidays",
+    "text": "Grandma says the turkey has to be cooked for eight hours because that's how it's always been done. — An appeal to tradition, and a dry turkey."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking something is right just because people have done it that way for a long time."
+   },
+   "pronunciation": {
+    "ipa": "/əˌpil tə tɹəˈdɪʃən/",
+    "respelling": "uh-peel tuh truh-DISH-un",
+    "tip": "Stress DISH in tradition: truh-DISH-un. The tr sounds almost like \"chr\" in fast American speech."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Critical: it suggests someone is defending a habit without thinking about it.",
+   "usage_note": "In meetings people say it as \"We've always done it this way.\" Tradition is not worthless: a practice that has lasted may have survived for good reasons, and it's fair to ask what those reasons are before changing it (sometimes called Chesterton's fence). The fallacy is treating age alone as proof. Its mirror image is the appeal to novelty.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "appeal to novelty",
+     "note": "The opposite mistake: assuming something is better because it is new."
+    },
+    {
+     "vs": "bandwagon fallacy",
+     "note": "The bandwagon fallacy relies on how many people do something now; the appeal to tradition relies on how long people have done it."
+    }
+   ],
+   "antonyms": [
+    "appeal to novelty"
+   ],
+   "collocations": [
+    "an appeal to tradition",
+    "rest on an appeal to tradition",
+    "more than an appeal to tradition",
+    "a simple appeal to tradition"
+   ],
+   "examples": {
+    "everyday": "\"Men have always been the ones to propose\" is an appeal to tradition, not an argument that it has to stay that way.",
+    "professional": "The only case for keeping the old approval process was an appeal to tradition, so we tested a faster one for a month.",
+    "analytical": "An appeal to tradition is fallacious when it treats the age of a practice as evidence of its value, though a practice's long survival may justify asking what purpose it serves."
+   },
+   "analogy": "An appeal to tradition is like keeping a light switch that controls nothing because it has always been on the wall.",
+   "etymology": "A translation of Latin argumentum ad antiquitatem, \"argument to antiquity.\"",
+   "common_mistakes": [
+    "Thinking every defense of tradition is fallacious; explaining what a tradition does well is a real argument.",
+    "Mixing it up with the appeal to novelty, which makes the opposite assumption."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "appeal to novelty",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/əˌpil tə ˈnɑvəlti/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of arguing that something is better or more correct simply because it is new or modern (Latin: argumentum ad novitatem)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "shopping",
+    "text": "I need the new model; it just came out. — What does it do that yours doesn't? — Well, it's new. — That's an appeal to novelty."
+   },
+   {
+    "sense": "at work",
+    "text": "We should switch to that framework; it's the latest thing. — Being the latest is an appeal to novelty. What problem does it solve for us?"
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking something is better just because it is new."
+   },
+   "pronunciation": {
+    "ipa": "/əˌpil tə ˈnɑvəlti/",
+    "respelling": "uh-peel tuh NAH-vul-tee",
+    "tip": "Stress NAH in novelty: NAH-vul-tee. The o is the \"ah\" of \"hot,\" not \"oh.\""
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Critical: it suggests being dazzled by the latest thing.",
+   "usage_note": "Marketing relies on it (\"new and improved,\" \"next-generation\"), and so does tech culture. New things often are better, because people learn, but newness is not the reason. The question to ask is what, specifically, the new thing does better. It is the mirror image of the appeal to tradition.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "appeal to tradition",
+     "note": "The opposite mistake: assuming something is better because it is old."
+    },
+    {
+     "vs": "bandwagon fallacy",
+     "note": "A new product may also be popular, but the bandwagon fallacy is about popularity, the appeal to novelty about newness."
+    }
+   ],
+   "antonyms": [
+    "appeal to tradition"
+   ],
+   "collocations": [
+    "an appeal to novelty",
+    "fall for an appeal to novelty",
+    "a pure appeal to novelty",
+    "the appeal to novelty in advertising"
+   ],
+   "examples": {
+    "everyday": "The label said \"new formula,\" but that's an appeal to novelty; it doesn't say the new formula works better.",
+    "professional": "Rewriting the app in a new language because it's trendy is an appeal to novelty unless it fixes a real problem.",
+    "analytical": "The appeal to novelty treats recency as a proxy for quality, an assumption that fails whenever new ideas have not yet been tested."
+   },
+   "analogy": "An appeal to novelty is like choosing a bridge because it opened yesterday, without asking whether anyone has checked that it holds weight.",
+   "etymology": "A translation of Latin argumentum ad novitatem, \"argument to newness.\"",
+   "common_mistakes": [
+    "Assuming that preferring a newer method is always this fallacy; it isn't if you can say what makes the new method better.",
+    "Saying \"NOH-vel-tee\"; the first vowel is \"ah\": NAH-vul-tee."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "appeal to consequences",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/əˌpil tə ˈkɑnsəˌkwɛnsɪz/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of arguing that a claim is true because believing it has good results, or false because believing it would have bad results (Latin: argumentum ad consequentiam)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a hard diagnosis",
+    "text": "The doctor can't be right; if I have diabetes, I'll have to give up sugar. — That's an appeal to consequences. Not liking the result doesn't change the test."
+   },
+   {
+    "sense": "at work",
+    "text": "The numbers can't be that bad; it would mean layoffs. — That's an appeal to consequences. Let's check the numbers first."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of deciding whether something is true by whether you like what would follow from it."
+   },
+   "pronunciation": {
+    "ipa": "/əˌpil tə ˈkɑnsəˌkwɛnsɪz/",
+    "respelling": "uh-peel tuh KAHN-suh-kwen-siz",
+    "tip": "Stress KAHN: KAHN-suh-kwen-siz. The plural ending -es is its own syllable, \"siz.\""
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic",
+    "formal"
+   ],
+   "connotation": "Critical: it suggests wishful thinking or fear in place of evidence.",
+   "usage_note": "Consequences are the right thing to think about when deciding what to do (\"Should we raise prices?\"). The fallacy is using them to decide what is true (\"Prices can't have risen, because that would hurt sales\"). Wishful thinking is the everyday version: believing something because you want it to be true.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "appeal to fear",
+     "note": "An appeal to fear pushes you to accept a claim by scaring you; an appeal to consequences rejects or accepts a claim because of what its truth would mean."
+    },
+    {
+     "vs": "slippery slope",
+     "note": "A slippery slope predicts a chain of bad results from an action; the appeal to consequences uses the results to judge whether a statement is true."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "an appeal to consequences",
+    "a fallacious appeal to consequences",
+    "reject a claim by an appeal to consequences",
+    "a form of appeal to consequences"
+   ],
+   "examples": {
+    "everyday": "\"There can't be life after death being a myth; then life would be meaningless\" is an appeal to consequences, whatever you think of the question.",
+    "professional": "Ignoring the security report because a breach would be embarrassing was an appeal to consequences, and it made the eventual breach worse.",
+    "analytical": "An appeal to consequences confuses two questions: whether a proposition is true, and whether it would be good if it were true."
+   },
+   "analogy": "An appeal to consequences is like refusing to look at the gas gauge because an empty tank would ruin your trip.",
+   "etymology": "A translation of Latin argumentum ad consequentiam, \"argument to the consequences.\"",
+   "common_mistakes": [
+    "Calling any talk of results this fallacy; weighing consequences is how you choose good actions.",
+    "Forgetting the plural: the usual name is \"appeal to consequences.\""
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "appeal to ridicule",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/əˌpil tə ˈɹɪdɪˌkjul/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of making an opponent's claim look silly or laughable instead of showing why it is wrong; also called appeal to mockery."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a family argument",
+    "text": "Oh sure, let's all just ride bikes to work in the snow. — Laughing at it is an appeal to ridicule. I asked about a bus pass."
+   },
+   {
+    "sense": "after a debate",
+    "text": "He didn't answer her point; he just did a funny voice and the crowd laughed. — Appeal to ridicule. It works on a crowd, but it isn't an argument."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Making someone's idea sound ridiculous so people laugh at it instead of thinking about it."
+   },
+   "pronunciation": {
+    "ipa": "/əˌpil tə ˈɹɪdɪˌkjul/",
+    "respelling": "uh-peel tuh RID-ih-kyool",
+    "tip": "Stress RID: RID-ih-kyool. The last syllable is \"kyool,\" like \"cue\" + l."
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic",
+    "neutral"
+   ],
+   "connotation": "Negative: it suggests mockery used to avoid a real answer.",
+   "usage_note": "It often comes with exaggeration (\"So you want us all to live in caves?\"), which is also a straw man. Humor can make a real point; a joke that shows a genuine contradiction is not a fallacy. The fallacy is when the laugh replaces the reason. Typical signals: eye-rolling, sarcastic paraphrase, \"Oh, come on.\"",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "straw man",
+     "note": "A straw man distorts an argument; an appeal to ridicule mocks it. They often appear together, when the distorted version is played for laughs."
+    },
+    {
+     "vs": "ad hominem",
+     "note": "Ad hominem mocks or attacks the person; the appeal to ridicule mocks the idea."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "resort to an appeal to ridicule",
+    "an appeal to ridicule instead of an argument",
+    "a cheap appeal to ridicule",
+    "answer with an appeal to ridicule"
+   ],
+   "examples": {
+    "everyday": "When I suggested splitting the bill by what we ordered, he said, \"Want me to get out a calculator too?\", an appeal to ridicule that dodged the point.",
+    "professional": "Her objection to the budget got an appeal to ridicule (\"Should we stop buying paper clips too?\") instead of an answer about the actual cost.",
+    "analytical": "An appeal to ridicule exploits the audience's reaction to an idea's presentation, which is independent of the idea's merit."
+   },
+   "analogy": "An appeal to ridicule is like booing a player off the field instead of checking whether they scored.",
+   "etymology": "Also known by the Latin reductio ad ridiculum, \"reduction to the ridiculous,\" a joking twist on reductio ad absurdum.",
+   "common_mistakes": [
+    "Confusing it with reductio ad absurdum, a valid method that shows a claim leads to a real contradiction.",
+    "Saying \"ri-DIK-ule\"; the stress is on the first syllable: RID-ih-kyool."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "guilt by association",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌɡɪlt baɪ əˌsoʊsiˈeɪʃən/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of judging a person or idea as bad because of the people or groups connected to it, rather than on its own merits.",
+     "Blame given to someone because of whom they know or spend time with, without evidence that they did anything wrong."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "school",
+    "text": "The principal thinks I cheated just because my friend did. — That's guilt by association. Did you show him your notes?"
+   },
+   {
+    "sense": "an idea, not a person",
+    "text": "We can't use that plan; a company that went bankrupt used it. — That's guilt by association. Did the plan cause the bankruptcy?"
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Judging someone or something as bad only because of who or what they are connected with."
+   },
+   "pronunciation": {
+    "ipa": "/ˌɡɪlt baɪ əˌsoʊsiˈeɪʃən/",
+    "respelling": "gilt by uh-soh-see-AY-shun",
+    "tip": "Stress AY in association: uh-soh-see-AY-shun. Guilt sounds like \"gilt\"; the u is silent."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral"
+   ],
+   "connotation": "Negative: it describes an unfair judgment.",
+   "usage_note": "Americans use it both for the fallacy and for unfair treatment in real life, especially in politics and the workplace (it was common in discussions of the McCarthy era). Links can be a reason to look more closely, but not proof. The positive version, \"honor by association\" (she must be good, she worked at a famous company), is the same mistake in reverse.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "ad hominem",
+     "note": "Ad hominem attacks the person's character directly; guilt by association attacks them through the people or groups they are linked to."
+    },
+    {
+     "vs": "genetic fallacy",
+     "note": "The genetic fallacy judges an idea by where it came from; guilt by association judges it by who else holds it or uses it."
+    }
+   ],
+   "antonyms": [
+    "honor by association"
+   ],
+   "collocations": [
+    "guilt by association",
+    "a case of guilt by association",
+    "smear someone with guilt by association",
+    "unfair guilt by association",
+    "be tarred by guilt by association"
+   ],
+   "examples": {
+    "everyday": "Refusing to try yoga because a cult once did yoga is guilt by association.",
+    "professional": "The candidate was passed over because her former boss was involved in a scandal, which was guilt by association; nobody found any problem with her own work.",
+    "analytical": "Guilt by association infers a property of an individual from a property of a group, an inference that fails unless every member of the group shares that property."
+   },
+   "analogy": "Guilt by association is like refusing to eat an apple because it came from the same tree as a rotten one.",
+   "etymology": "An English phrase in use since the early 20th century; it became common in American political debate in the late 1940s and 1950s.",
+   "common_mistakes": [
+    "Saying \"guilty by association\" when you mean the fallacy; the noun phrase is \"guilt by association\" (though \"guilty by association\" is fine as an adjective: \"He was found guilty by association\").",
+    "Pronouncing the u in guilt; it sounds like \"gilt.\""
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "no true Scotsman",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌnoʊ ˌtɹu ˈskɑtsmən/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A fallacy in which someone protects a general claim from a counterexample by redefining the group so the counterexample no longer counts (\"No true fan would leave early\"); also called the appeal to purity."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "sports fans",
+    "text": "Real fans never leave before the final whistle. — My dad's been a season-ticket holder for thirty years and he leaves early. — Then he's not a real fan. — That's a no true Scotsman."
+   },
+   {
+    "sense": "food",
+    "text": "No New Yorker puts pineapple on pizza. — I'm from Brooklyn and I do. — Well, no true New Yorker. — Ha, the no true Scotsman fallacy."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Saving a claim about a group by saying anyone who doesn't fit it isn't a \"real\" member of the group."
+   },
+   "pronunciation": {
+    "ipa": "/ˌnoʊ ˌtɹu ˈskɑtsmən/",
+    "respelling": "noh troo SKAHTS-mun",
+    "tip": "Stress SCOTS: noh-troo-SKAHTS-mun. The -man in Scotsman is weak: \"mun.\""
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Critical: it suggests someone is dodging evidence by moving the definition.",
+   "usage_note": "Often used as a noun phrase (\"That's a no true Scotsman\") or with fallacy (\"the no true Scotsman fallacy\"). The giveaway is the word \"true\" or \"real\" added after a counterexample appears. It isn't a fallacy when the definition is fixed in advance and the person really is outside it: \"No vegetarian eats steak\" is just what vegetarian means.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "moving the goalposts",
+     "note": "Moving the goalposts changes what counts as proof; no true Scotsman changes who counts as a member of the group."
+    },
+    {
+     "vs": "special pleading",
+     "note": "Special pleading makes an unjustified exception to a rule; no true Scotsman makes the exception by redefining the group."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the no true Scotsman fallacy",
+    "a classic no true Scotsman",
+    "pull a no true Scotsman",
+    "a no true Scotsman argument"
+   ],
+   "examples": {
+    "everyday": "When I said I know a programmer who uses a mouse, he said no real programmer does, which is a textbook no true Scotsman.",
+    "professional": "\"No good manager would miss that\" became a no true Scotsman as soon as the best manager on the team admitted she had missed it.",
+    "analytical": "The no true Scotsman fallacy makes a generalization unfalsifiable: any counterexample is ruled out by definition, so the claim no longer says anything about the world."
+   },
+   "analogy": "No true Scotsman is like a game where you win every bet because, whenever you lose, you decide that round didn't count.",
+   "etymology": "Named by the British philosopher Antony Flew in the 1970s, after his story of a Scotsman who, reading about a crime by a man from Aberdeen, says, \"No true Scotsman would do such a thing.\"",
+   "common_mistakes": [
+    "Using it for any definition; it's a fallacy only when the definition is changed after a counterexample appears.",
+    "Writing \"Scottsman\" or \"Scotchman\"; the spelling is Scotsman, with a capital S."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "Gish gallop",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˈɡɪʃ ˌɡæləp/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A debate tactic of firing off many weak arguments, half-truths and claims so quickly that the opponent cannot answer them all in the time available."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "watching a debate",
+    "text": "He made twenty claims in three minutes. How is she supposed to answer that? — She can't. It's a Gish gallop. Best move is to pick the weakest one and take it apart."
+   },
+   {
+    "sense": "online",
+    "text": "My cousin replied with a wall of links and bullet points. — Classic Gish gallop. Ask him for his single best source."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Overwhelming an opponent with so many quick, weak claims that they can't answer them all."
+   },
+   "pronunciation": {
+    "ipa": "/ˈɡɪʃ ˌɡæləp/",
+    "respelling": "GISH gal-up",
+    "tip": "Gish has a hard g, as in \"give\": GISH, not \"jish.\" Gallop is GAL-up, with stress on the first syllable."
+   },
+   "us_usage": "common",
+   "register": [
+    "informal",
+    "neutral"
+   ],
+   "connotation": "Negative: it accuses someone of debating in bad faith.",
+   "usage_note": "It works because it is much faster to make a false claim than to correct one, so any claim left unanswered looks like a win to the audience. Common answers: name the tactic, pick one or two claims and refute them thoroughly, and ask the galloper to defend their strongest point. Online it often looks like a pile of links or a long list of \"just asking questions.\"",
+   "word_family": [
+    "Gish galloping (noun)",
+    "Gish galloper (noun)"
+   ],
+   "distinctions": [
+    {
+     "vs": "red herring",
+     "note": "A red herring distracts with one irrelevant point; a Gish gallop overwhelms with many points, relevant or not."
+    },
+    {
+     "vs": "proof by assertion",
+     "note": "Proof by assertion repeats one claim until it sounds true; a Gish gallop piles up many different claims."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "do a Gish gallop",
+    "a classic Gish gallop",
+    "answer a Gish gallop",
+    "resort to the Gish gallop"
+   ],
+   "examples": {
+    "everyday": "Arguing with him is exhausting; every question gets a Gish gallop of statistics he can't source.",
+    "professional": "The consultant's report was a Gish gallop of forty recommendations, most of them unsupported, so we asked for the three with the best evidence.",
+    "analytical": "The Gish gallop exploits an asymmetry: refuting a claim takes far more time than making it, so the format of a timed debate rewards quantity over accuracy."
+   },
+   "analogy": "A Gish gallop is like throwing twenty balls at a goalkeeper at once; letting a few in doesn't mean any of them was a good shot.",
+   "etymology": "Coined in the 1990s by the American anthropologist Eugenie Scott, after the creationist debater Duane Gish, known for this style. A gallop is a horse's fastest pace.",
+   "common_mistakes": [
+    "Saying \"jish\"; the g is hard, as in \"give.\"",
+    "Writing it in lowercase; Gish is a surname, so it is capitalized."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "fallacy fallacy",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˈfæləsi ˌfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The mistake of concluding that a claim is false because an argument for it is fallacious or badly made; also called the argument from fallacy (Latin: argumentum ad logicam)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a health claim",
+    "text": "Your argument for exercise was a bandwagon fallacy, so exercise must be useless. — Now that's the fallacy fallacy. My argument was bad, but exercise is still good for you."
+   },
+   {
+    "sense": "online",
+    "text": "I found a fallacy in her post, so she's wrong. — Careful, that's the fallacy fallacy. She could be right for better reasons than the ones she gave."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Thinking a claim must be false just because someone argued for it badly."
+   },
+   "pronunciation": {
+    "ipa": "/ˈfæləsi ˌfæləsi/",
+    "respelling": "FAL-uh-see fal-uh-see",
+    "tip": "Say fallacy twice, with the stronger stress on the first one: FAL-uh-see fal-uh-see."
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic",
+    "informal"
+   ],
+   "connotation": "Wry: the name is a little joke, a fallacy about fallacies.",
+   "usage_note": "It is a useful reminder for people who have just learned the names of fallacies: spotting a fallacy shows that an argument doesn't prove its conclusion, not that the conclusion is wrong. A true claim can be defended badly. To show a claim is false, you need evidence against it.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "logical fallacy",
+     "note": "A logical fallacy is any flawed reasoning; the fallacy fallacy is the specific flaw of rejecting a conclusion because its argument was flawed."
+    },
+    {
+     "vs": "denying the antecedent",
+     "note": "The fallacy fallacy is a special case: \"If the argument is sound, the conclusion is true; the argument isn't sound; so the conclusion is false.\""
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "commit the fallacy fallacy",
+    "fall into the fallacy fallacy",
+    "an example of the fallacy fallacy",
+    "beware the fallacy fallacy"
+   ],
+   "examples": {
+    "everyday": "He shouted \"Straw man!\" and declared victory, but that's the fallacy fallacy; my point could still be right.",
+    "professional": "The study's first analysis was flawed, but rejecting its finding outright would be the fallacy fallacy; a better analysis might confirm it.",
+    "analytical": "The fallacy fallacy is a form of denying the antecedent: an unsound argument for P is not an argument against P."
+   },
+   "analogy": "The fallacy fallacy is like deciding a restaurant's food is bad because the waiter described it poorly.",
+   "etymology": "A playful doubling of fallacy; also called argumentum ad logicam, \"argument to logic.\"",
+   "common_mistakes": [
+    "Thinking it excuses bad arguments; it only means a bad argument doesn't disprove its conclusion.",
+    "Confusing it with the fact that a fallacy was committed; it is the next step, wrongly rejecting the conclusion."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "argument from incredulity",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌɑɹɡjəmənt fɹəm ˌɪnkɹəˈduləti/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of concluding that something is false because you find it hard to believe or understand; also called the argument from personal incredulity."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "science",
+    "text": "I can't see how a plane that heavy stays in the air, so something doesn't add up. — That's an argument from incredulity. Not understanding lift doesn't make it fake."
+   },
+   {
+    "sense": "a news story",
+    "text": "There's no way one guy built that whole app alone. — Why not? Saying you can't imagine it is just an argument from incredulity."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Deciding something can't be true just because you personally can't believe or understand it."
+   },
+   "pronunciation": {
+    "ipa": "/ˌɑɹɡjəmənt fɹəm ˌɪnkɹəˈduləti/",
+    "respelling": "ar-gyuh-munt frum in-kruh-DOO-luh-tee",
+    "tip": "Stress DOO in incredulity: in-kruh-DOO-luh-tee. \"From\" is weak: frum."
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic",
+    "neutral"
+   ],
+   "connotation": "Critical: it suggests someone is putting their own imagination in place of evidence.",
+   "usage_note": "Typical phrases: \"I just can't believe that...\", \"There's no way...\", \"How could that possibly...?\" Surprise is a fair reason to ask for evidence, but it's not evidence. Much of science, from a moving Earth to germs, once seemed unbelievable.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "argument from ignorance",
+     "note": "The argument from ignorance says a claim is false because it hasn't been proven; the argument from incredulity says it's false because it seems unbelievable to me."
+    },
+    {
+     "vs": "appeal to ridicule",
+     "note": "An appeal to ridicule makes others laugh at an idea; the argument from incredulity is the speaker's own disbelief."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "an argument from incredulity",
+    "the argument from personal incredulity",
+    "rest on an argument from incredulity",
+    "a classic argument from incredulity"
+   ],
+   "examples": {
+    "everyday": "\"There's no way the pyramids were built by people with ropes and ramps\" is an argument from incredulity, not a historical argument.",
+    "professional": "The manager dismissed the fraud report with an argument from incredulity: he couldn't believe a trusted employee would do it.",
+    "analytical": "The argument from incredulity treats the limits of one person's imagination as limits on what is possible, a premise that has no evidential support."
+   },
+   "analogy": "An argument from incredulity is like insisting a magic trick must be real magic because you can't figure out how it was done; it tells you about your knowledge, not about the trick.",
+   "etymology": "Incredulity is from Latin incredulitas, \"unbelief,\" from in- \"not\" + credulus \"believing.\"",
+   "common_mistakes": [
+    "Mixing up incredulity (disbelief) with incredibility (being hard to believe).",
+    "Stressing \"in-CRED-ulity\"; the stress is on DOO."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "relative privation",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌɹɛlətɪv pɹaɪˈveɪʃən/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A fallacy that dismisses a problem or complaint because there are worse problems somewhere else (\"People are starving, so stop complaining\"); also called the appeal to worse problems or \"not as bad as\" fallacy."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a complaint at home",
+    "text": "The landlord still hasn't fixed the heater. — At least you have a roof over your head. — That's relative privation. Other people's problems don't fix my heater."
+   },
+   {
+    "sense": "at work",
+    "text": "Why worry about a two-second delay when other teams have outages? — That's relative privation. Both can be worth fixing."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Brushing off a problem by saying there are worse problems elsewhere."
+   },
+   "pronunciation": {
+    "ipa": "/ˌɹɛlətɪv pɹaɪˈveɪʃən/",
+    "respelling": "rel-uh-tiv pry-VAY-shun",
+    "tip": "Stress VAY in privation: pry-VAY-shun. The first syllable rhymes with \"try.\""
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic"
+   ],
+   "connotation": "Critical: it suggests someone is dismissing a real concern.",
+   "usage_note": "Most people know the idea better through its everyday forms: \"first-world problems,\" \"it could be worse,\" \"there are children starving.\" Comparing problems is fine when you have to set priorities with limited time or money; the fallacy is claiming a problem doesn't matter at all because a bigger one exists. The reverse form says something is good because it could be worse (\"At least he only yelled\").",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "whataboutism",
+     "note": "Whataboutism answers criticism by pointing to someone else's wrongdoing; relative privation dismisses a problem by pointing to a bigger one."
+    },
+    {
+     "vs": "red herring",
+     "note": "Relative privation is one specific kind of red herring: it changes the subject to a worse problem."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the fallacy of relative privation",
+    "an appeal to relative privation",
+    "a form of relative privation",
+    "argue from relative privation"
+   ],
+   "examples": {
+    "everyday": "When I said my knee hurt, he said soldiers have lost legs, which is relative privation, not sympathy.",
+    "professional": "Rejecting the accessibility fixes because \"we have bigger bugs\" was relative privation; the fixes took one afternoon.",
+    "analytical": "Relative privation assumes that only the worst problem deserves attention, a premise that would make almost every problem unworthy of solution."
+   },
+   "analogy": "Relative privation is like a doctor refusing to treat your broken arm because someone in the next room has a broken leg.",
+   "etymology": "Privation is from Latin privatio, \"a taking away,\" from privare, \"to deprive\"; relative because the problem is judged only by comparison.",
+   "common_mistakes": [
+    "Confusing it with honest prioritizing: saying \"let's fix the outage first\" is not this fallacy.",
+    "Thinking the fallacy says the bigger problem doesn't matter; it says the smaller problem matters too."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "nirvana fallacy",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/nɪɹˌvɑnə ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of rejecting a realistic solution because it isn't perfect, comparing it with an ideal that can't actually be reached; also called the perfect solution fallacy."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "health",
+    "text": "Why wear a seat belt? People still die in crashes with them on. — That's the nirvana fallacy. They save a lot of lives even if they don't save all of them."
+   },
+   {
+    "sense": "at work",
+    "text": "Code reviews don't catch every bug, so why bother? — Nirvana fallacy. Catching half of them is still a big win."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Rejecting a good solution because it isn't perfect."
+   },
+   "pronunciation": {
+    "ipa": "/nɪɹˌvɑnə ˈfæləsi/",
+    "respelling": "nir-vah-nuh FAL-uh-see",
+    "tip": "Stress VAH in nirvana and FAL in fallacy. Nirvana is nir-VAH-nuh, with the \"ah\" of \"father.\""
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic"
+   ],
+   "connotation": "Critical: it suggests someone is using an impossible standard to block progress.",
+   "usage_note": "The everyday sayings for the same idea are \"Don't let the perfect be the enemy of the good\" and \"Something is better than nothing.\" The question to ask is \"Better than what?\": a plan should be compared with the real alternatives, including doing nothing, not with a perfect world.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "false dilemma",
+     "note": "The nirvana fallacy often creates a false dilemma between a perfect solution and none at all, ignoring partial solutions."
+    },
+    {
+     "vs": "moving the goalposts",
+     "note": "Moving the goalposts keeps raising the standard; the nirvana fallacy sets it at perfection from the start."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the nirvana fallacy",
+    "commit the nirvana fallacy",
+    "an example of the nirvana fallacy",
+    "fall into the nirvana fallacy"
+   ],
+   "examples": {
+    "everyday": "Saying diets are pointless because people sometimes cheat on them is the nirvana fallacy.",
+    "professional": "The board turned down the new safety rules because they wouldn't prevent every accident, a clear case of the nirvana fallacy.",
+    "analytical": "The nirvana fallacy evaluates a policy against an unattainable ideal rather than against feasible alternatives, so every real policy fails the test."
+   },
+   "analogy": "The nirvana fallacy is like refusing an umbrella because it won't keep your shoes dry.",
+   "etymology": "Named by the American economist Harold Demsetz in 1969, after nirvana, the Buddhist state of perfect peace, used loosely to mean an ideal, perfect state.",
+   "common_mistakes": [
+    "Using it whenever someone criticizes a plan; pointing out a real weakness isn't the fallacy, rejecting the plan for not being perfect is.",
+    "Confusing it with the band or the Buddhist term on its own; here nirvana just means \"a perfect world.\""
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "middle ground fallacy",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌmɪdəl ˈɡɹaʊnd ˌfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of assuming that a compromise between two positions must be correct; also called the argument to moderation, the golden mean fallacy or argumentum ad temperantiam."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a disagreement about facts",
+    "text": "You say the earth is round, he says it's flat, so maybe the truth is somewhere in between. — That's the middle ground fallacy. Some questions have one right answer."
+   },
+   {
+    "sense": "buying a car",
+    "text": "The dealer said $30,000, I said $20,000, so $25,000 is fair, right? — Not necessarily. That's the middle ground fallacy if the car is only worth $20,000."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking the answer halfway between two views must be the right one."
+   },
+   "pronunciation": {
+    "ipa": "/ˌmɪdəl ˈɡɹaʊnd ˌfæləsi/",
+    "respelling": "mid-ul GROWND fal-uh-see",
+    "tip": "Stress GROUND: mid-ul-GROWND fal-uh-see. In middle, the dd is a quick flap: MID-ul."
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic",
+    "neutral"
+   ],
+   "connotation": "Critical: it warns that compromise is not the same as truth.",
+   "usage_note": "Compromise is often wise in negotiation, where the goal is an agreement both sides can live with. It is a fallacy only when the question is one of fact or right and wrong. One side can push the \"middle\" toward itself simply by starting with an extreme position, which is why negotiators open high.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "false balance",
+     "note": "False balance presents two sides as equally supported; the middle ground fallacy assumes the truth lies between them."
+    },
+    {
+     "vs": "middle ground",
+     "note": "A middle ground on its own is just a compromise position, often a good one; the fallacy is assuming it must be correct."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the middle ground fallacy",
+    "commit the middle ground fallacy",
+    "a version of the middle ground fallacy",
+    "warn against the middle ground fallacy"
+   ],
+   "examples": {
+    "everyday": "If one friend says the movie starts at 7 and another says 9, assuming it starts at 8 is the middle ground fallacy; just check the ticket.",
+    "professional": "Splitting the difference between the engineer's estimate and the sales team's promise was the middle ground fallacy; the work still took as long as the engineer said.",
+    "analytical": "The middle ground fallacy assumes the truth is a function of the positions people happen to hold, so moving one extreme moves the supposed truth."
+   },
+   "analogy": "The middle ground fallacy is like settling an argument about whether a bridge is safe by closing it halfway.",
+   "etymology": "From middle ground, \"a position between two extremes.\" The Latin name argumentum ad temperantiam means \"argument to moderation.\"",
+   "common_mistakes": [
+    "Thinking all compromise is fallacious; in negotiation, meeting in the middle is often reasonable.",
+    "Calling it \"the middle-of-the-road fallacy\"; the usual names are middle ground fallacy and argument to moderation."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "loaded language",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌloʊdɪd ˈlæŋɡwɪdʒ/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "Words chosen for their strong emotional effect, which push listeners toward a conclusion without arguing for it (\"regime\" instead of \"government,\" \"scheme\" instead of \"plan\"); also called emotive language."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "reading the news",
+    "text": "This article calls the protesters a \"mob\" and the police \"heroes.\" — That's loaded language. Let's find a report that just says what happened."
+   },
+   {
+    "sense": "at work",
+    "text": "Can we not call it a \"reckless spending spree\" in the email? — Fine. \"Higher spending than planned\" is less loaded language."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Emotional words used to push people's opinion, instead of neutral words and real reasons."
+   },
+   "pronunciation": {
+    "ipa": "/ˌloʊdɪd ˈlæŋɡwɪdʒ/",
+    "respelling": "loh-did LANG-gwij",
+    "tip": "Stress LANG: loh-did-LANG-gwij. Language has a g sound in the middle: LANG-gwij."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Critical: it suggests manipulation through word choice.",
+   "usage_note": "Pairs of words for the same thing show it clearly: freedom fighter or terrorist, tax relief or tax cuts for the rich, estate tax or death tax, firm or stubborn. Every word has some coloring, so the question is whether the choice of words is doing work that evidence should do. Journalists and lawyers are trained to avoid it; advertisers and campaigns use it on purpose.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "loaded question",
+     "note": "A loaded question hides an assumption in a question (\"Have you stopped lying?\"); loaded language hides a judgment in a word."
+    },
+    {
+     "vs": "euphemism",
+     "note": "A euphemism softens something unpleasant (\"passed away\"); loaded language can soften or harden, depending on the effect the speaker wants."
+    }
+   ],
+   "antonyms": [
+    "neutral language"
+   ],
+   "collocations": [
+    "use loaded language",
+    "full of loaded language",
+    "avoid loaded language",
+    "politically loaded language",
+    "emotionally loaded language"
+   ],
+   "examples": {
+    "everyday": "My sister said I \"stole\" the last slice of pizza, which is loaded language for \"ate.\"",
+    "professional": "The survey question was full of loaded language (\"Do you support the job-killing regulation?\"), so the results were useless.",
+    "analytical": "Loaded language persuades by connotation rather than denotation: two descriptions may refer to the same facts while inviting opposite judgments."
+   },
+   "analogy": "Loaded language is like a tinted window: you still see the scene, but it has already been colored for you.",
+   "etymology": "Loaded in the sense \"carrying a hidden charge,\" as a loaded gun or a loaded question does; in use since the early 20th century.",
+   "common_mistakes": [
+    "Thinking only political words can be loaded; everyday words like \"nagging\" or \"cheap\" carry judgments too.",
+    "Confusing loaded language (a word choice) with a loaded question (a question with a built-in assumption)."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "proof by assertion",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌpɹuf baɪ əˈsɝʃən/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of trying to establish a claim by stating it, often over and over, without giving evidence; related to argument by repetition (argumentum ad nauseam)."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "an argument at home",
+    "text": "I'm right. I'm right, and you know I'm right. — Saying it three times is proof by assertion. Show me the receipt."
+   },
+   {
+    "sense": "politics",
+    "text": "He's said the election was stolen in every speech. — Repeating it isn't evidence. That's proof by assertion."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Trying to prove something just by saying it, often again and again, instead of giving evidence."
+   },
+   "pronunciation": {
+    "ipa": "/ˌpɹuf baɪ əˈsɝʃən/",
+    "respelling": "proof by uh-SUR-shun",
+    "tip": "Stress SUR in assertion: uh-SUR-shun. The first a is a weak \"uh.\""
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic",
+    "neutral"
+   ],
+   "connotation": "Critical: it implies the speaker has no real support.",
+   "usage_note": "Repetition works on people: a statement heard many times starts to feel true (psychologists call this the illusory truth effect), which is why slogans and talking points are repeated. Signals include \"Everyone knows...,\" \"It's obvious that...\" and simply saying the claim louder. In law and debate, an unsupported claim is called a bare assertion.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "begging the question",
+     "note": "Begging the question hides the conclusion in the premises; proof by assertion offers no premises at all."
+    },
+    {
+     "vs": "Gish gallop",
+     "note": "A Gish gallop throws out many claims; proof by assertion leans on one claim, repeated."
+    }
+   ],
+   "antonyms": [
+    "proof by evidence"
+   ],
+   "collocations": [
+    "rely on proof by assertion",
+    "nothing but proof by assertion",
+    "a case of proof by assertion",
+    "proof by assertion and repetition"
+   ],
+   "examples": {
+    "everyday": "\"This is the best pizza in town, period\" is proof by assertion until you tell me why.",
+    "professional": "The proposal said three times that customers want the feature but never cited a survey or a support ticket; it was proof by assertion.",
+    "analytical": "Proof by assertion substitutes the speaker's confidence for evidence, and its persuasive power comes from familiarity rather than support."
+   },
+   "analogy": "Proof by assertion is like a lawyer who wins a case by repeating \"My client is innocent\" louder than the prosecutor can talk.",
+   "etymology": "A mock-mathematical name, like proof by contradiction or proof by induction; assertion is from Latin assertio, \"a claim.\"",
+   "common_mistakes": [
+    "Treating every claim without a footnote as this fallacy; uncontroversial facts don't need proof every time.",
+    "Saying \"uh-SER-tee-un\"; assertion ends in \"shun.\""
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "argument from silence",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌɑɹɡjəmənt fɹəm ˈsaɪləns/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "Reasoning that draws a conclusion from the absence of something in the evidence, such as a writer's failure to mention an event (Latin: argumentum ex silentio); a fallacy when nobody would have been expected to mention it."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "history class",
+    "text": "His diary never mentions the war, so he must have been against it. — That's an argument from silence. Maybe he just didn't write about politics."
+   },
+   {
+    "sense": "a group chat",
+    "text": "She hasn't answered, so she must be mad at me. — Argument from silence. Her phone could just be dead."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Concluding something from the fact that a source says nothing about it."
+   },
+   "pronunciation": {
+    "ipa": "/ˌɑɹɡjəmənt fɹəm ˈsaɪləns/",
+    "respelling": "ar-gyuh-munt frum SY-luns",
+    "tip": "Stress SY in silence: SY-luns. \"From\" is weak: frum."
+   },
+   "us_usage": "formal or literary",
+   "register": [
+    "academic"
+   ],
+   "connotation": "Neutral to critical: historians use it carefully; it becomes a fallacy when overused.",
+   "usage_note": "Historians and Bible scholars use it with care. Silence counts as evidence only when the source would very likely have mentioned the thing if it were true: a detailed list of a city's kings that leaves out a king is meaningful; a short letter that doesn't mention the weather is not. The detective version is Sherlock Holmes's \"dog that didn't bark.\"",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "argument from ignorance",
+     "note": "The argument from ignorance says a claim is false because it hasn't been proven; the argument from silence reasons from what a particular source fails to say."
+    },
+    {
+     "vs": "absence of evidence",
+     "note": "\"Absence of evidence is not evidence of absence\" is the slogan used against weak arguments from silence, though absence can be evidence when you would expect to find something."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "an argument from silence",
+    "a weak argument from silence",
+    "rely on an argument from silence",
+    "the argument from silence in history"
+   ],
+   "examples": {
+    "everyday": "Assuming the restaurant has no vegetarian dishes because the sign outside doesn't list any is an argument from silence.",
+    "professional": "The auditor warned that the report's claim, based only on the contract not mentioning penalties, was an argument from silence.",
+    "analytical": "An argument from silence is only as strong as the expectation that the source would have recorded the fact had it been true."
+   },
+   "analogy": "An argument from silence is like assuming nobody's home because the doorbell didn't ring; it depends on whether anyone would have rung it.",
+   "etymology": "A translation of Latin argumentum ex silentio, \"argument from silence.\"",
+   "common_mistakes": [
+    "Assuming it is always a fallacy; when a source would surely mention something, its silence is real evidence.",
+    "Confusing it with the argument from ignorance, which concerns what hasn't been proven at all."
+   ],
+   "biblical_note": "Scholars debate arguments from silence in biblical studies, for example when a book or an early writer doesn't mention an event or a figure; the question is always whether the writer had reason to mention it.",
+   "traditions": []
+  }
+ },
+ {
+  "word": "false balance",
+  "domains": [
+   "logic"
+  ],
+  "phonetic": "/ˌfɔls ˈbæləns/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The presenting of two sides of an issue as equally supported when the evidence strongly favors one, especially in news reporting; also called bothsidesism."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "watching the news",
+    "text": "Why did they put one climate scientist against one guy who says it's a hoax? — It's false balance. It makes it look like a 50-50 debate when it isn't."
+   },
+   {
+    "sense": "writing a school paper",
+    "text": "Should I give both sides equal space? — If almost all the research says one thing, equal space would be false balance."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Making two sides look equally strong when the evidence clearly favors one of them."
+   },
+   "pronunciation": {
+    "ipa": "/ˌfɔls ˈbæləns/",
+    "respelling": "fawls BAL-uns",
+    "tip": "Stress BAL: fawls-BAL-uns. False has the \"aw\" of \"law\" (many Americans say it like \"fahls\")."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral",
+    "academic"
+   ],
+   "connotation": "Critical: it suggests misleading fairness.",
+   "usage_note": "Mostly used about journalism, science communication and education. It is the opposite failure from one-sided reporting: in trying to be fair to people, the report becomes unfair to the facts. Fair reporting gives each view space in proportion to its support. \"Both sides\" is fine when the evidence really is divided, or when the question is about values rather than facts.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "false equivalence",
+     "note": "False equivalence says two different things are the same (\"a parking ticket is like a robbery\"); false balance presents two positions as equally supported."
+    },
+    {
+     "vs": "middle ground fallacy",
+     "note": "False balance shows both sides as equal; the middle ground fallacy concludes the truth is between them."
+    }
+   ],
+   "antonyms": [
+    "weight of evidence"
+   ],
+   "collocations": [
+    "create a false balance",
+    "a case of false balance",
+    "avoid false balance",
+    "false balance in the media",
+    "accuse a network of false balance"
+   ],
+   "examples": {
+    "everyday": "Inviting one doctor and one anti-vaccine blogger to argue as equals is false balance.",
+    "professional": "The editor cut the opposing quote because including it would have created a false balance on a settled scientific question.",
+    "analytical": "False balance misrepresents the distribution of expert opinion; presenting views equally implies that the evidence is equally divided."
+   },
+   "analogy": "False balance is like a scale with one side full of bricks and the other with a feather, and a referee who announces it's a tie.",
+   "etymology": "A phrase from media criticism, common since the early 2000s; balance in the journalistic sense means giving fair space to different views.",
+   "common_mistakes": [
+    "Using it whenever two sides are shown; it is false balance only when the evidence is lopsided.",
+    "Confusing it with false equivalence, which compares two things rather than two positions in a debate."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ }
+]

@@ -1,0 +1,485 @@
+[
+ {
+  "word": "denying the antecedent",
+  "domains": ["logic"],
+  "phonetic": "/dɪˌnaɪɪŋ ðə ˌæntəˈsidənt/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy with the form \"If P, then Q; not P; therefore, not Q,\" which is invalid because Q may be true for some other reason."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "the weather",
+    "text": "If it rains, the street gets wet. It didn't rain, so the street isn't wet. — That's denying the antecedent. The street cleaner just came by."
+   },
+   {
+    "sense": "a job",
+    "text": "If you have a degree, you can get the job. I don't have one, so I can't. — That's denying the antecedent. Experience might get you in too."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking that if the \"if\" part of a rule is false, the \"then\" part must be false too."
+   },
+   "pronunciation": {
+    "ipa": "/dɪˌnaɪɪŋ ðə ˌæntəˈsidənt/",
+    "respelling": "dih-ny-ing thuh an-tuh-SEE-dunt",
+    "tip": "Stress SEE in antecedent: an-tuh-SEE-dunt. Denying is dih-NY-ing."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "In \"If P, then Q,\" P is the antecedent and Q is the consequent. The rule only says what happens when P is true; it says nothing about when P is false. Valid forms are modus ponens (P, so Q) and modus tollens (not Q, so not P). Denying the antecedent and affirming the consequent are the two classic invalid forms. It is valid only for \"if and only if\" statements.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "affirming the consequent",
+     "note": "Affirming the consequent goes \"If P then Q; Q; so P.\" Denying the antecedent goes \"If P then Q; not P; so not Q.\" Both are invalid."
+    },
+    {
+     "vs": "modus tollens",
+     "note": "Modus tollens (\"If P then Q; not Q; so not P\") is the valid form people confuse it with: deny the consequent, not the antecedent."
+    }
+   ],
+   "antonyms": ["modus tollens"],
+   "collocations": [
+    "the fallacy of denying the antecedent",
+    "commit the fallacy of denying the antecedent",
+    "a case of denying the antecedent",
+    "denying the antecedent and affirming the consequent"
+   ],
+   "examples": {
+    "everyday": "\"If I eat junk food, I'll gain weight; I don't eat junk food, so I won't gain weight\" is denying the antecedent.",
+    "professional": "\"If the server is overloaded, the site is slow; it isn't overloaded, so the slowness is impossible\" is denying the antecedent; the database could be the problem.",
+    "analytical": "Denying the antecedent is invalid because a conditional's truth is compatible with the consequent being true while the antecedent is false."
+   },
+   "analogy": "Denying the antecedent is like saying \"If you're a cat, you have fur; you're not a cat, so you have no fur\" to a dog.",
+   "etymology": "Antecedent is from Latin antecedens, \"going before\"; it names the \"if\" part of a conditional statement.",
+   "common_mistakes": [
+    "Confusing it with modus tollens, which denies the consequent and is valid.",
+    "Saying \"an-TEE-see-dent\"; the stress is on SEE: an-tuh-SEE-dunt."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "affirming a disjunct",
+  "domains": ["logic"],
+  "phonetic": "/əˌfɝmɪŋ ə dɪsˈdʒʌŋkt/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy with the form \"P or Q; P; therefore, not Q,\" which is invalid when \"or\" is inclusive, because both P and Q may be true."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a job candidate",
+    "text": "She's either smart or hardworking. She's smart, so she must be lazy. — That's affirming a disjunct. She can be both."
+   },
+   {
+    "sense": "a broken printer",
+    "text": "It's either out of paper or out of ink. It's out of paper, so the ink's fine. — Affirming a disjunct. Check the ink too."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking that because one of two possibilities is true, the other must be false."
+   },
+   "pronunciation": {
+    "ipa": "/əˌfɝmɪŋ ə dɪsˈdʒʌŋkt/",
+    "respelling": "uh-fur-ming uh dis-JUNGKT",
+    "tip": "Stress JUNCT in disjunct: dis-JUNGKT. Affirming is uh-FUR-ming."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "In logic, \"or\" is usually inclusive: \"P or Q\" means at least one is true, maybe both. So learning that P is true tells you nothing about Q. The valid form is the disjunctive syllogism: \"P or Q; not P; therefore Q.\" The argument is valid only when the \"or\" is exclusive (exactly one is true), as in \"The light is either on or off.\"",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "disjunctive syllogism",
+     "note": "The valid form: deny one option to conclude the other. Affirming a disjunct affirms one option to deny the other."
+    },
+    {
+     "vs": "false dilemma",
+     "note": "A false dilemma pretends there are only two options; affirming a disjunct pretends two options can't both be true."
+    }
+   ],
+   "antonyms": ["disjunctive syllogism"],
+   "collocations": [
+    "the fallacy of affirming a disjunct",
+    "commit the fallacy of affirming a disjunct",
+    "an example of affirming a disjunct",
+    "affirming a disjunct with an inclusive or"
+   ],
+   "examples": {
+    "everyday": "\"You can have cake or ice cream; you chose cake, so no ice cream\" is affirming a disjunct, unless the \"or\" really means only one.",
+    "professional": "The bug report said the crash came from either the network or the cache, and once the network fault was found, closing the ticket was affirming a disjunct; the cache was broken too.",
+    "analytical": "Affirming a disjunct treats inclusive disjunction as exclusive, inferring the falsity of one disjunct from the truth of the other."
+   },
+   "analogy": "Affirming a disjunct is like deciding a pizza can't have mushrooms because it has peppers.",
+   "etymology": "Disjunct is from Latin disjunctus, \"separated\"; in logic it means one of the parts of an \"or\" statement.",
+   "common_mistakes": [
+    "Forgetting that everyday \"or\" is sometimes exclusive (\"soup or salad\"); then the inference is fine.",
+    "Writing \"affirming the disjunct\"; both are seen, but \"affirming a disjunct\" is the standard name."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "undistributed middle",
+  "domains": ["logic"],
+  "phonetic": "/ˌʌndɪˈstɹɪbjətɪd ˈmɪdəl/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy in a categorical syllogism in which the middle term, the one shared by both premises, never refers to all members of its class, so the premises don't connect (\"All cats are mammals; all dogs are mammals; so all cats are dogs\"); in full, the fallacy of the undistributed middle."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "politics",
+    "text": "Communists support public schools. You support public schools. So you're a communist. — That's the undistributed middle. Lots of people support public schools."
+   },
+   {
+    "sense": "at home",
+    "text": "Fish live in water, whales live in water, so whales are fish. — The undistributed middle! Living in water doesn't make you a fish."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of concluding two things are the same kind because they share one feature."
+   },
+   "pronunciation": {
+    "ipa": "/ˌʌndɪˈstɹɪbjətɪd ˈmɪdəl/",
+    "respelling": "un-dih-STRIB-yuh-tid MID-ul",
+    "tip": "Stress STRIB in undistributed and MID in middle: un-dih-STRIB-yuh-tid MID-ul."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "A syllogism links two terms through a middle term. In \"All A are M; all B are M,\" the middle term M (mammals, water animals) only covers part of its class each time, so A and B may be different parts of it. It is behind much guilt by association: \"Bad people do X; you do X; so you're bad.\"",
+   "word_family": ["fallacy of the undistributed middle (noun, full name)", "distributed term (noun)"],
+   "distinctions": [
+    {
+     "vs": "guilt by association",
+     "note": "Guilt by association often has the structure of an undistributed middle: sharing a trait with a bad group doesn't put you in it."
+    },
+    {
+     "vs": "affirming the consequent",
+     "note": "Affirming the consequent is the same mistake in \"if-then\" form: if A then M; M; so A."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the undistributed middle",
+    "the fallacy of the undistributed middle",
+    "commit the undistributed middle",
+    "a classic undistributed middle"
+   ],
+   "examples": {
+    "everyday": "\"All good students study late; I study late; so I'm a good student\" is the undistributed middle.",
+    "professional": "The report argued that because successful startups and our team both work long hours, we'll succeed, which is the undistributed middle.",
+    "analytical": "The undistributed middle is invalid because, unless the middle term is distributed in at least one premise, the two premises may refer to non-overlapping parts of its class."
+   },
+   "analogy": "The undistributed middle is like deciding two strangers are sisters because they both wear red shoes.",
+   "etymology": "From traditional logic: a term is distributed when a statement refers to every member of its class; the middle term is the one shared by both premises.",
+   "common_mistakes": [
+    "Thinking it's about anything in the middle; middle refers to the term the two premises share.",
+    "Assuming the conclusion is false; it may be true, it just doesn't follow."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "illicit major",
+  "domains": ["logic"],
+  "phonetic": "/ɪˌlɪsɪt ˈmeɪdʒɚ/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy in a categorical syllogism in which the major term refers to all members of its class in the conclusion but not in the major premise (\"All dogs are animals; no cats are dogs; so no cats are animals\")."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a logic class",
+    "text": "All doctors went to college. No nurses are doctors. So no nurses went to college? — That's an illicit major. The first premise says nothing about everyone who went to college."
+   },
+   {
+    "sense": "everyday reasoning",
+    "text": "Every Apple product is expensive, and this isn't an Apple product, so it can't be expensive. — Illicit major. Plenty of other things are expensive."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "A syllogism mistake where the conclusion says something about all of a group when the premise only covered part of it."
+   },
+   "pronunciation": {
+    "ipa": "/ɪˌlɪsɪt ˈmeɪdʒɚ/",
+    "respelling": "ih-lis-it MAY-jer",
+    "tip": "Stress LIS in illicit and MAY in major: ih-LIS-it MAY-jer. Illicit sounds like \"elicit.\""
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "In a categorical syllogism, the major term is the predicate of the conclusion (\"animals\" in \"no cats are animals\"). A negative conclusion talks about every member of that class, so the major premise must too. \"All dogs are animals\" only says dogs are some of the animals. It is mostly met in logic courses, often with its partner, the illicit minor.",
+   "word_family": ["illicit process of the major term (noun, full name)"],
+   "distinctions": [
+    {
+     "vs": "illicit minor",
+     "note": "The same mistake with the minor term, the subject of the conclusion."
+    },
+    {
+     "vs": "denying the antecedent",
+     "note": "The \"if-then\" version of the same error: if dog, then animal; not a dog; so not an animal."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the fallacy of illicit major",
+    "commit an illicit major",
+    "illicit major and illicit minor",
+    "an example of illicit major"
+   ],
+   "examples": {
+    "everyday": "\"All my friends like pizza; you're not my friend; so you don't like pizza\" is an illicit major.",
+    "professional": "\"All our premium clients pay on time; this client isn't premium, so they won't pay on time\" is an illicit major.",
+    "analytical": "Illicit major occurs when the major term is distributed in the conclusion but undistributed in the major premise, so the conclusion claims more than the premises support."
+   },
+   "analogy": "Illicit major is like knowing all roses are flowers and concluding that a tulip, not being a rose, isn't a flower.",
+   "etymology": "Illicit is from Latin illicitus, \"not allowed\"; the major term is the predicate of a syllogism's conclusion.",
+   "common_mistakes": [
+    "Confusing illicit with elicit; they sound alike, but illicit means \"not allowed.\"",
+    "Mixing up major and minor: the major term is the predicate of the conclusion, the minor term is its subject."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "illicit minor",
+  "domains": ["logic"],
+  "phonetic": "/ɪˌlɪsɪt ˈmaɪnɚ/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy in a categorical syllogism in which the minor term refers to all members of its class in the conclusion but not in the minor premise (\"All cats are mammals; all cats are pets; so all mammals are pets\")."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a logic class",
+    "text": "All squares are rectangles, and all squares have four sides, so all things with four sides are rectangles? — Illicit minor. Not everything with four sides is a square."
+   },
+   {
+    "sense": "music",
+    "text": "All my favorite songs are jazz, and all my favorite songs are old, so all old songs are jazz. — That's an illicit minor, and also wrong."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "A syllogism mistake where the conclusion's subject covers all of a group, though the premise covered only some of it."
+   },
+   "pronunciation": {
+    "ipa": "/ɪˌlɪsɪt ˈmaɪnɚ/",
+    "respelling": "ih-lis-it MY-ner",
+    "tip": "Stress LIS in illicit and MY in minor: ih-LIS-it MY-ner. Minor sounds like \"miner.\""
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "The minor term is the subject of the conclusion (\"mammals\" in \"all mammals are pets\"). A conclusion that begins with \"all\" makes a claim about every member, so the premise must also cover every member. \"All cats are pets\" only tells us about the mammals that are cats. Like the illicit major, it mostly appears in logic textbooks.",
+   "word_family": ["illicit process of the minor term (noun, full name)"],
+   "distinctions": [
+    {
+     "vs": "illicit major",
+     "note": "The same mistake with the major term, the predicate of the conclusion."
+    },
+    {
+     "vs": "hasty generalization",
+     "note": "A hasty generalization jumps from a few cases to all; the illicit minor is a structural version inside a syllogism."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the fallacy of illicit minor",
+    "commit an illicit minor",
+    "illicit minor and illicit major",
+    "an example of illicit minor"
+   ],
+   "examples": {
+    "everyday": "\"All my cousins are tall, and all my cousins are from Ohio, so everyone from Ohio is tall\" is an illicit minor.",
+    "professional": "\"All our top sellers are under $20 and all our top sellers are blue, so everything under $20 is blue\" is an illicit minor, and it's easy to miss in a slide deck.",
+    "analytical": "Illicit minor occurs when the minor term is distributed in the conclusion but undistributed in the minor premise."
+   },
+   "analogy": "Illicit minor is like meeting three friendly dogs from one shelter and concluding that every animal in that shelter is a friendly dog.",
+   "etymology": "Illicit is from Latin illicitus, \"not allowed\"; the minor term is the subject of a syllogism's conclusion.",
+   "common_mistakes": [
+    "Mixing up major and minor; the minor term is the subject of the conclusion.",
+    "Spelling it \"ilicit\"; it has two l's: illicit."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "fallacy of four terms",
+  "domains": ["logic"],
+  "phonetic": "/ˌfæləsi əv ˌfɔɹ ˈtɝmz/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy in which a syllogism uses four terms instead of three, often because one word is used in two different senses (\"Nothing is better than happiness; a sandwich is better than nothing; so a sandwich is better than happiness\"); Latin: quaternio terminorum."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a word game",
+    "text": "A feather is light, and what is light can't be dark, so a feather can't be dark. — That's the fallacy of four terms. \"Light\" means two different things there."
+   },
+   {
+    "sense": "a joke argument",
+    "text": "Nothing is better than a vacation, and a parking ticket is better than nothing, so a parking ticket is better than a vacation. — Ha, fallacy of four terms: \"nothing\" changes meaning."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "A broken syllogism that sneaks in a fourth idea, often by using one word in two senses."
+   },
+   "pronunciation": {
+    "ipa": "/ˌfæləsi əv ˌfɔɹ ˈtɝmz/",
+    "respelling": "fal-uh-see uv for TURMZ",
+    "tip": "Stress TERMS: fal-uh-see uv for TURMZ. Four sounds like \"for.\""
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "A valid syllogism has exactly three terms, each used twice. The most common way to get four is equivocation: the same word with two meanings (light, nothing, bank, right). Spotting it means asking whether each repeated word means the same thing both times.",
+   "word_family": ["quaternio terminorum (Latin name)"],
+   "distinctions": [
+    {
+     "vs": "equivocation",
+     "note": "Equivocation is using a word in two senses; when that happens in a syllogism, the result is the fallacy of four terms."
+    },
+    {
+     "vs": "undistributed middle",
+     "note": "Both break the link between premises: the undistributed middle has three terms but a weak middle; the four-terms fallacy has no shared middle at all."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the fallacy of four terms",
+    "commit the fallacy of four terms",
+    "an example of the fallacy of four terms",
+    "equivocation and the fallacy of four terms"
+   ],
+   "examples": {
+    "everyday": "\"Only man is rational; no woman is a man; so no woman is rational\" is the fallacy of four terms, since \"man\" means \"humans\" in one line and \"males\" in the next.",
+    "professional": "The contract argument mixed \"cost\" meaning price paid with \"cost\" meaning total expense, a fallacy of four terms hidden in legal wording.",
+    "analytical": "The fallacy of four terms invalidates a syllogism because, without a single middle term common to both premises, nothing links the major and minor terms."
+   },
+   "analogy": "The fallacy of four terms is like a relay race where the baton is handed to someone on a different team.",
+   "etymology": "A translation of Latin quaternio terminorum, \"a set of four terms.\"",
+   "common_mistakes": [
+    "Counting words instead of meanings; a syllogism can have four terms with only three different words.",
+    "Writing \"fallacy of the four terms\"; the usual form has no \"the.\""
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "existential fallacy",
+  "domains": ["logic"],
+  "phonetic": "/ˌɛɡzɪˌstɛnʃəl ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A formal fallacy in which a conclusion asserts that something exists (\"some X are Y\") when the premises are only general statements that could be true even if no such things exist (\"All unicorns have horns; so some unicorns have horns\")."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a store policy",
+    "text": "The sign says all trespassers will be prosecuted, so someone has been prosecuted. — Existential fallacy. Maybe nobody's ever trespassed."
+   },
+   {
+    "sense": "a school rule",
+    "text": "Every student who scores 100 gets a prize, so someone got a prize this year. — That's the existential fallacy. Nobody might have scored 100."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Concluding that something exists from a general rule that could be true even if nothing like it exists."
+   },
+   "pronunciation": {
+    "ipa": "/ˌɛɡzɪˌstɛnʃəl ˈfæləsi/",
+    "respelling": "eg-zih-sten-shul FAL-uh-see",
+    "tip": "Stress STEN in existential and FAL in fallacy: eg-zih-STEN-shul FAL-uh-see. The x sounds like \"gz.\""
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "In modern logic, \"All X are Y\" means \"If anything is an X, it is a Y,\" which is true even when there are no X's at all (\"All perpetual-motion machines are illegal in Ohio\"). So you can't get \"Some X are Y\" from it without assuming X's exist. Aristotle's traditional logic did assume this, which is why some syllogisms valid in older textbooks are invalid in modern ones.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "existential",
+     "note": "The adjective on its own usually relates to existence or to existentialism (\"an existential crisis\"); in this term it refers to claims that something exists."
+    },
+    {
+     "vs": "square of opposition",
+     "note": "The traditional square of opposition allows inferences from \"all\" to \"some\"; modern logic blocks them because of the existential fallacy."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the existential fallacy",
+    "commit the existential fallacy",
+    "an example of the existential fallacy",
+    "the existential fallacy in syllogisms"
+   ],
+   "examples": {
+    "everyday": "\"All refunds require a receipt, so some refunds were given with receipts\" is the existential fallacy if the store has never given a refund.",
+    "professional": "The audit caught an existential fallacy: the policy said all exceptions must be approved, but that didn't prove any approved exceptions existed.",
+    "analytical": "The existential fallacy draws a particular conclusion, which has existential import, from universal premises, which in modern logic have none."
+   },
+   "analogy": "The existential fallacy is like reading \"All guests must wear ties\" on an invitation and concluding that guests have already arrived.",
+   "etymology": "From existential, \"relating to existence\" (Latin existentia), because the conclusion claims that something exists.",
+   "common_mistakes": [
+    "Connecting it with existentialism, the philosophy of Sartre and others; it is only about logical claims that something exists.",
+    "Thinking every \"all\" to \"some\" inference is wrong; it's fine if you already know the things exist."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ }
+]

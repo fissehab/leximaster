@@ -405,5 +405,99 @@
    "biblical_note": "",
    "traditions": []
   }
+ },
+ {
+  "word": "panic mode",
+  "domains": [
+   "common_phrases",
+   "feelings"
+  ],
+  "phonetic": "/ˈpænɪk ˌmoʊd/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A state of sudden alarm in which a person or group stops thinking calmly and rushes to deal with a problem, often making things worse (\"go into panic mode\").",
+     "In computing, a simple way for a compiler to recover from a syntax error by skipping input until it reaches a safe point, such as a semicolon, and continuing from there."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a deadline",
+    "text": "The report's due in an hour and the file won't open! — Okay, don't go into panic mode. Check your email; I sent you a copy yesterday."
+   },
+   {
+    "sense": "lost keys",
+    "text": "Where were you? You didn't answer your phone! — Sorry, my battery died. — I was in full panic mode."
+   },
+   {
+    "sense": "at work",
+    "text": "Sales dropped one week and the whole office switched into panic mode. — Yeah, and then it went back up the next week."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "A state of sudden fear or alarm in which you rush to act instead of thinking calmly."
+   },
+   "pronunciation": {
+    "ipa": "/ˈpænɪk ˌmoʊd/",
+    "respelling": "PAN-ik mohd",
+    "tip": "Stress PAN: PAN-ik mohd. Panic has the short a of \"cat.\""
+   },
+   "us_usage": "common",
+   "register": [
+    "informal"
+   ],
+   "connotation": "Mildly negative and often humorous; people use it about themselves to admit they overreacted.",
+   "usage_note": "Usually with go, be, switch or kick: \"go into panic mode,\" \"be in full panic mode,\" \"panic mode kicked in.\" It borrows the idea of a machine's \"mode\" (sleep mode, airplane mode) and suggests an automatic switch: once panic mode is on, careful thinking is off. It's often used for groups too: \"The whole team was in panic mode before the launch.\" The opposite is staying calm or keeping a cool head. A panic attack is a medical event; panic mode is everyday, informal and usually less serious.",
+   "word_family": [
+    "panic (noun, verb)",
+    "panicked (adjective, past)",
+    "panicky (adjective)",
+    "panic button (noun: hit the panic button)"
+   ],
+   "distinctions": [
+    {
+     "vs": "panic attack",
+     "note": "A panic attack is a sudden episode of intense physical fear (racing heart, shortness of breath) and a medical term; panic mode is an informal phrase for rushing around in alarm."
+    },
+    {
+     "vs": "crisis mode",
+     "note": "Crisis mode means focusing everything on an emergency, often in an organized way; panic mode suggests the reaction is disorganized or out of proportion."
+    },
+    {
+     "vs": "hit the panic button",
+     "note": "Hitting the panic button is the moment you overreact; being in panic mode is the state that follows."
+    }
+   ],
+   "antonyms": [
+    "calm",
+    "keep a cool head",
+    "business as usual"
+   ],
+   "collocations": [
+    "go into panic mode",
+    "be in full panic mode",
+    "switch into panic mode",
+    "panic mode kicks in",
+    "out of panic mode"
+   ],
+   "examples": {
+    "everyday": "When I couldn't find my passport an hour before the flight, I went into total panic mode and emptied every drawer in the house.",
+    "professional": "The server outage put the whole support team in panic mode, so the manager stepped in to assign one task to each person.",
+    "analytical": "People in panic mode narrow their attention to the immediate threat, which helps in real danger but leads to poor decisions in complex situations."
+   },
+   "analogy": "Panic mode is like a smoke alarm going off for burnt toast: loud, urgent and bigger than the problem.",
+   "etymology": "Panic comes from Greek panikos, \"of Pan,\" the god of the wild, who was said to cause sudden, groundless fear in travelers and armies. Mode, from Latin modus \"manner,\" is used here as in a machine's operating mode.",
+   "common_mistakes": [
+    "Saying \"go in panic mode\"; the usual form is \"go into panic mode.\"",
+    "Spelling the past tense \"paniced\"; it is panicked (and panicking), with a k.",
+    "Using it for a medical panic attack; panic mode is informal and everyday."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
  }
 ]

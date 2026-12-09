@@ -1,0 +1,1316 @@
+[
+ {
+  "word": "sunk cost fallacy",
+  "domains": ["logic", "professional"],
+  "phonetic": "/ˌsʌŋk ˌkɔst ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The tendency to keep putting time, money or effort into something because of what you have already spent on it, even when continuing is no longer the best choice; also called the Concorde fallacy."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a bad movie",
+    "text": "This movie is terrible, but we paid fifteen bucks, so let's stay. — The money's gone either way. Staying is just the sunk cost fallacy."
+   },
+   {
+    "sense": "a career",
+    "text": "I hate law, but I've already spent three years in law school. — That's the sunk cost fallacy talking. The question is what you want the next thirty years to look like."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Continuing with something only because you've already put a lot into it, even though quitting would be better."
+   },
+   "pronunciation": {
+    "ipa": "/ˌsʌŋk ˌkɔst ˈfæləsi/",
+    "respelling": "sunk kawst FAL-uh-see",
+    "tip": "Sunk and cost get light stress, and FAL gets the main one: sunk-kawst-FAL-uh-see. Many Americans say cost as \"kahst.\""
+   },
+   "us_usage": "common",
+   "register": ["neutral", "professional"],
+   "connotation": "Critical but sympathetic: almost everyone falls for it.",
+   "usage_note": "One of the most widely known fallacies in American business and everyday talk. A sunk cost is money, time or effort already spent that you can't get back. Good decisions look only at future costs and benefits: \"Knowing what I know now, would I start this today?\" Everyday versions: \"throwing good money after bad,\" staying in a bad relationship because of the years already invested, finishing a bad book because you're halfway through.",
+   "word_family": ["sunk cost (noun)", "sunk-cost (adjective: sunk-cost thinking)"],
+   "distinctions": [
+    {
+     "vs": "commitment",
+     "note": "Sticking with a project because it will still pay off is commitment; sticking with it only because of what you've already spent is the sunk cost fallacy."
+    },
+    {
+     "vs": "loss aversion",
+     "note": "Loss aversion is the general dislike of losing; it is one reason people fall for the sunk cost fallacy, since quitting feels like admitting a loss."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "fall for the sunk cost fallacy",
+    "a victim of the sunk cost fallacy",
+    "avoid the sunk cost fallacy",
+    "a classic case of the sunk cost fallacy",
+    "the sunk cost fallacy kicks in"
+   ],
+   "examples": {
+    "everyday": "I kept fixing my old car because I'd already spent so much on repairs, which was the sunk cost fallacy; a new one would have been cheaper.",
+    "professional": "The company poured another two million into the failing software project, a textbook sunk cost fallacy driven by the five million already spent.",
+    "analytical": "The sunk cost fallacy violates a basic principle of rational choice: only costs and benefits that differ between the available options should affect a decision."
+   },
+   "analogy": "The sunk cost fallacy is like staying on the wrong train because you've already ridden it for an hour.",
+   "etymology": "A sunk cost is an accounting term for spending that can't be recovered (money that has \"sunk\" like a ship). The nickname Concorde fallacy comes from the British-French supersonic jet, which governments kept funding long after it was clear it wouldn't pay off.",
+   "common_mistakes": [
+    "Saying \"sunken cost fallacy\"; the standard form is sunk cost.",
+    "Thinking past spending never matters; it can teach you something about the future, but it shouldn't by itself be a reason to continue."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "correlation does not imply causation",
+  "domains": ["statistics", "logic"],
+  "phonetic": "/ˌkɔɹəˈleɪʃən ˌdʌz ˌnɑt ɪmˌplaɪ kɔˈzeɪʃən/",
+  "meanings": [
+   {
+    "pos": "phrase",
+    "senses": [
+     "A saying that warns that two things happening together, or rising and falling together, does not prove that one causes the other; the fallacy it warns against is called cum hoc ergo propter hoc."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a health headline",
+    "text": "Coffee drinkers live longer, so I'm having another cup. — Correlation does not imply causation. Maybe people who drink coffee are just healthier in other ways."
+   },
+   {
+    "sense": "at work",
+    "text": "Sales went up after we changed the logo. — Correlation doesn't imply causation. It was also the holiday season."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "phrase",
+    "definition": "Two things happening together doesn't prove that one causes the other."
+   },
+   "pronunciation": {
+    "ipa": "/ˌkɔɹəˈleɪʃən ˌdʌz ˌnɑt ɪmˌplaɪ kɔˈzeɪʃən/",
+    "respelling": "kor-uh-LAY-shun duz NAHT im-ply kaw-ZAY-shun",
+    "tip": "The strong beats are LAY, NOT and ZAY: kor-uh-LAY-shun duz NAHT im-ply kaw-ZAY-shun. In speech, \"does not\" often becomes \"doesn't.\""
+   },
+   "us_usage": "common",
+   "register": ["neutral", "academic"],
+   "connotation": "Neutral and cautionary; it can sound a little smug when used to dismiss any data.",
+   "usage_note": "Often shortened to \"correlation isn't causation.\" A correlation can come from a third factor (ice cream sales and drownings both rise in summer, because of the heat), from reverse causation (sick people take more medicine, which doesn't mean medicine makes people sick) or from pure chance. Randomized experiments are the main way to test causation. The phrase is a warning, not a dismissal: correlation is often the first clue to a real cause, as with smoking and lung cancer.",
+   "word_family": ["correlation isn't causation (short form)", "cum hoc ergo propter hoc (Latin name of the fallacy)"],
+   "distinctions": [
+    {
+     "vs": "post hoc ergo propter hoc",
+     "note": "Post hoc assumes that what came first caused what came after; the correlation fallacy assumes that things that happen together cause each other."
+    },
+    {
+     "vs": "confounding variable",
+     "note": "A confounding variable is the hidden third factor that often explains a misleading correlation."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "remember that correlation does not imply causation",
+    "the old rule that correlation does not imply causation",
+    "a reminder that correlation does not imply causation",
+    "correlation does not imply causation, but"
+   ],
+   "examples": {
+    "everyday": "Kids with bigger feet read better, but correlation does not imply causation: older kids have bigger feet and more reading practice.",
+    "professional": "Before we credit the new onboarding emails, remember that correlation does not imply causation; we need an A/B test.",
+    "analytical": "Correlation does not imply causation because an association between X and Y is also produced by a common cause Z, by Y causing X, or by selection effects in the sample."
+   },
+   "analogy": "Saying correlation implies causation is like deciding roosters make the sun rise because they always crow at dawn.",
+   "etymology": "An English slogan from statistics, popular since the 20th century. The fallacy's Latin name, cum hoc ergo propter hoc, means \"with this, therefore because of this.\"",
+   "common_mistakes": [
+    "Using it to dismiss every correlation; correlations are often good evidence that something deserves a closer look.",
+    "Saying \"correlation does not equal causation\" in formal writing; it's common in speech, but \"imply\" is the standard wording."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "single cause fallacy",
+  "domains": ["logic"],
+  "phonetic": "/ˌsɪŋɡəl ˌkɔz ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of assuming that an outcome has one simple cause when it actually results from several causes working together; also called causal oversimplification."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "sports",
+    "text": "We lost because the ref made one bad call. — That's the single cause fallacy. We also missed six free throws."
+   },
+   {
+    "sense": "the news",
+    "text": "Gas prices are high because of the president. — That's the single cause fallacy. Oil markets, wars and refineries all play a part."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Blaming one cause for something that really has many causes."
+   },
+   "pronunciation": {
+    "ipa": "/ˌsɪŋɡəl ˌkɔz ˈfæləsi/",
+    "respelling": "sing-gul kawz FAL-uh-see",
+    "tip": "Main stress on FAL: sing-gul-kawz-FAL-uh-see. Single has a g sound: SING-gul."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "neutral"],
+   "connotation": "Critical: it suggests a lazy or one-sided explanation.",
+   "usage_note": "Common in arguments about crime, the economy, health and history, where people pick the one cause that fits their politics. The fix is to ask \"What else contributed?\" A cause can be real and still not be the only one: video games, family life and mental health may all play a part in one teenager's behavior.",
+   "word_family": ["causal oversimplification (noun, the same fallacy)"],
+   "distinctions": [
+    {
+     "vs": "false cause",
+     "note": "False cause names the wrong cause; the single cause fallacy names a real cause but treats it as the whole story."
+    },
+    {
+     "vs": "oversimplification",
+     "note": "Oversimplification is any explanation that leaves out too much; the single cause fallacy oversimplifies causes in particular."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the single cause fallacy",
+    "commit the single cause fallacy",
+    "an example of the single cause fallacy",
+    "fall into the single cause fallacy"
+   ],
+   "examples": {
+    "everyday": "Blaming your bad grades only on your teacher is the single cause fallacy when you also skipped homework.",
+    "professional": "The postmortem avoided the single cause fallacy: it listed the bad deployment, the missing alert and the tired on-call engineer as causes.",
+    "analytical": "The single cause fallacy treats a causal factor as sufficient when it is at most one necessary condition among several."
+   },
+   "analogy": "The single cause fallacy is like blaming the last straw for breaking the camel's back and forgetting the rest of the load.",
+   "etymology": "A descriptive English name; the older term is causal oversimplification.",
+   "common_mistakes": [
+    "Thinking the fallacy means the named cause is fake; usually it's real, just not alone.",
+    "Writing \"single-cause fallacy\" and \"single cause fallacy\" in the same text; both are seen, but pick one."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "Texas sharpshooter fallacy",
+  "domains": ["logic", "statistics"],
+  "phonetic": "/ˌtɛksəs ˈʃɑɹpˌʃutɚ ˌfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of finding a pattern in random data after the fact, by focusing on a cluster that stands out and ignoring the rest, and then treating the pattern as meaningful."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a coincidence",
+    "text": "Three people on our street got sick this year. It must be the cell tower! — Or it's the Texas sharpshooter fallacy. With enough streets, some will have three sick people by chance."
+   },
+   {
+    "sense": "investing",
+    "text": "This fund picked the winners five years in a row! — Out of thousands of funds, some will by luck. Choosing it now is the Texas sharpshooter fallacy."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Picking out a pattern in random results after the fact and treating it as proof of something."
+   },
+   "pronunciation": {
+    "ipa": "/ˌtɛksəs ˈʃɑɹpˌʃutɚ ˌfæləsi/",
+    "respelling": "tek-sus SHARP-shoo-ter fal-uh-see",
+    "tip": "Stress SHARP: tek-sus SHARP-shoo-ter fal-uh-see. Texas is TEK-sus, with a weak second syllable."
+   },
+   "us_usage": "common",
+   "register": ["neutral", "academic"],
+   "connotation": "Critical, with a humorous image.",
+   "usage_note": "Common in discussions of disease clusters, conspiracy theories, prophecies and investing. Random data always has clumps, so a clump found by looking everywhere proves little. The fix is to state the hypothesis first and then test it on new data. In science it's related to data dredging and p-hacking.",
+   "word_family": ["Texas sharpshooter (noun)"],
+   "distinctions": [
+    {
+     "vs": "cherry-picking",
+     "note": "Cherry-picking selects the evidence that supports a claim you already hold; the Texas sharpshooter fallacy finds the claim in the evidence afterward."
+    },
+    {
+     "vs": "clustering illusion",
+     "note": "The clustering illusion is the perception of patterns in random data; the Texas sharpshooter fallacy is the argument built on that perception."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the Texas sharpshooter fallacy",
+    "a case of the Texas sharpshooter fallacy",
+    "commit the Texas sharpshooter fallacy",
+    "warn about the Texas sharpshooter fallacy"
+   ],
+   "examples": {
+    "everyday": "Saying an old prophecy \"predicted\" this year's events, after matching its vague lines to the news, is the Texas sharpshooter fallacy.",
+    "professional": "The analyst tested fifty customer segments and reported the one that responded to the ad, a Texas sharpshooter fallacy that didn't hold up in the next campaign.",
+    "analytical": "The Texas sharpshooter fallacy defines the hypothesis after observing the data, so the apparent fit is guaranteed and carries no evidential weight."
+   },
+   "analogy": "The Texas sharpshooter fallacy is like shooting a barn wall and then painting the target around the tightest group of holes.",
+   "etymology": "From an American joke about a Texan who fires at the side of a barn and then paints a bullseye around the tightest cluster of bullet holes, calling himself a sharpshooter.",
+   "common_mistakes": [
+    "Writing \"Texas sharp-shooter\"; sharpshooter is one word.",
+    "Using it for any cluster; a cluster predicted in advance and confirmed by testing is real evidence."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "cherry-picking",
+  "domains": ["logic", "statistics"],
+  "phonetic": "/ˈtʃɛɹiˌpɪkɪŋ/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of choosing only the facts, data or examples that support your position and ignoring those that don't; also called suppressed evidence or the fallacy of incomplete evidence.",
+     "The practice of choosing only the best or most profitable items, customers or tasks from a group and leaving the rest."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a debate about weather",
+    "text": "Look, last winter was the coldest in years! So much for global warming. — That's cherry-picking. One cold winter out of a long warming trend."
+   },
+   {
+    "sense": "reviews",
+    "text": "The ad quotes three five-star reviews. — Sure, but it has two thousand one-star ones. That's cherry-picking."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Picking only the evidence that supports you and ignoring the evidence that doesn't."
+   },
+   "pronunciation": {
+    "ipa": "/ˈtʃɛɹiˌpɪkɪŋ/",
+    "respelling": "CHAIR-ee-pik-ing",
+    "tip": "Stress CHER: CHAIR-ee-pik-ing. Cherry starts with \"ch\" as in \"chair.\""
+   },
+   "us_usage": "common",
+   "register": ["neutral", "informal"],
+   "connotation": "Negative: it implies a one-sided, misleading use of evidence.",
+   "usage_note": "Very common in American politics, science and business. Typical forms: quoting one study out of twenty, choosing a start date for a chart that makes a trend look good, quoting only the positive reviews, or picking the best quarter to show investors. The verb is cherry-pick (\"She cherry-picked the data\"). In business and sports, cherry-picking can also mean taking only the easy, profitable work and leaving the rest to others.",
+   "word_family": ["cherry-pick (verb)", "cherry-picked (adjective: cherry-picked data)", "cherry-picker (noun)"],
+   "distinctions": [
+    {
+     "vs": "Texas sharpshooter fallacy",
+     "note": "Cherry-picking selects evidence for a claim you already hold; the Texas sharpshooter fallacy finds the claim in random data after looking."
+    },
+    {
+     "vs": "hasty generalization",
+     "note": "A hasty generalization draws a broad conclusion from too few examples; cherry-picking chooses the examples on purpose."
+    }
+   ],
+   "antonyms": ["full disclosure"],
+   "collocations": [
+    "accuse someone of cherry-picking",
+    "cherry-picking data",
+    "cherry-picking evidence",
+    "cherry-picking quotes",
+    "a clear case of cherry-picking"
+   ],
+   "examples": {
+    "everyday": "My brother's case for staying up late was pure cherry-picking: he mentioned the one night it didn't hurt his grades.",
+    "professional": "Reviewers flagged cherry-picking in the report, which showed only the three months when the campaign beat its target.",
+    "analytical": "Cherry-picking biases a conclusion by conditioning on the evidence that supports it, so even accurate individual facts can add up to a false picture."
+   },
+   "analogy": "Cherry-picking is like judging a whole tree by the few ripe cherries in your basket.",
+   "etymology": "From picking only the best, ripest cherries from a tree. The \"evidence\" sense became common in the late 20th century.",
+   "common_mistakes": [
+    "Using it for any selection; summarizing evidence fairly, including what goes against you, is not cherry-picking.",
+    "Writing it without the hyphen (\"cherry picking\"); the hyphenated form is standard for the noun and verb."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "hot hand fallacy",
+  "domains": ["statistics", "logic"],
+  "phonetic": "/ˌhɑt ˈhænd ˌfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The belief that a person who has had a run of successes is more likely to succeed on the next try, when each try is actually independent of the last."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "basketball",
+    "text": "Give him the ball, he's made four in a row! — Could be the hot hand fallacy. His shooting average is the same as always."
+   },
+   {
+    "sense": "a casino",
+    "text": "I've won three hands, I'm on fire, I'm doubling my bet. — That's the hot hand fallacy. The cards don't know you won."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Believing someone on a winning streak is more likely to keep winning, when the chances haven't actually changed."
+   },
+   "pronunciation": {
+    "ipa": "/ˌhɑt ˈhænd ˌfæləsi/",
+    "respelling": "haht HAND fal-uh-see",
+    "tip": "Stress HAND: haht-HAND fal-uh-see. Hot has the \"ah\" of \"father.\""
+   },
+   "us_usage": "common",
+   "register": ["neutral", "academic"],
+   "connotation": "Neutral; it's a well-known topic in sports and psychology.",
+   "usage_note": "A 1985 study of basketball by Thomas Gilovich, Robert Vallone and Amos Tversky found that shooters' streaks were no longer than chance would produce, and the hot hand became a famous example of seeing patterns in randomness. Later research found a flaw in that analysis and some evidence of a small real effect, so many experts now say the belief is exaggerated rather than entirely false. It is clearly a fallacy for truly random events like dice, roulette and card draws.",
+   "word_family": ["hot hand (noun)", "be on fire (informal: on a streak)"],
+   "distinctions": [
+    {
+     "vs": "gambler's fallacy",
+     "note": "The gambler's fallacy expects a streak to end (\"red is due\"); the hot hand fallacy expects it to continue. Both assume independent events affect each other."
+    },
+    {
+     "vs": "regression fallacy",
+     "note": "The regression fallacy misreads a return to normal after a streak; the hot hand fallacy wrongly expects the streak to go on."
+    }
+   ],
+   "antonyms": ["gambler's fallacy"],
+   "collocations": [
+    "the hot hand fallacy",
+    "fall for the hot hand fallacy",
+    "the debate over the hot hand fallacy",
+    "the hot hand fallacy in sports"
+   ],
+   "examples": {
+    "everyday": "After three good guesses in trivia, my friend started betting snacks on every answer, which was the hot hand fallacy in action.",
+    "professional": "Investors who pile into a fund after a few strong years are often showing the hot hand fallacy; past returns rarely predict future ones.",
+    "analytical": "The hot hand fallacy treats independent trials as positively autocorrelated, overestimating the probability of success after a run of successes."
+   },
+   "analogy": "The hot hand fallacy is like thinking a coin that landed heads three times is now \"warmed up\" for heads.",
+   "etymology": "From \"hot hand,\" sports slang for a player on a scoring streak, + fallacy; the term spread after the 1985 basketball study.",
+   "common_mistakes": [
+    "Confusing it with the gambler's fallacy, which makes the opposite prediction.",
+    "Saying the hot hand is completely proven false; the research is still debated for skilled performance."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "prosecutor's fallacy",
+  "domains": ["statistics", "logic"],
+  "phonetic": "/ˌpɹɑsəˌkjutɚz ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A statistical error in which the probability of the evidence if someone is innocent is mistaken for the probability that they are innocent given the evidence; more generally, confusing the probability of A given B with the probability of B given A."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a crime show",
+    "text": "The DNA matches, and only one person in a million would match by chance, so he's guilty! — That's the prosecutor's fallacy. In a city of five million, about five people would match."
+   },
+   {
+    "sense": "a medical test",
+    "text": "The test is 99% accurate and I tested positive, so I'm 99% sure to have it? — Not necessarily. That's the prosecutor's fallacy if the disease is rare."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Mixing up \"how likely is this evidence if he's innocent?\" with \"how likely is he innocent, given this evidence?\""
+   },
+   "pronunciation": {
+    "ipa": "/ˌpɹɑsəˌkjutɚz ˈfæləsi/",
+    "respelling": "prah-sih-kyoo-terz FAL-uh-see",
+    "tip": "Stress PRAH in prosecutor and FAL in fallacy. Prosecutor's is PRAH-sih-kyoo-terz."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical, but serious: it has contributed to wrongful convictions.",
+   "usage_note": "It matters in courts, medicine and data science. A tiny chance of a random match sounds like near-certain guilt, but you also have to consider how many other people could match and how likely guilt was before the test (the base rate). Bayes' theorem is the tool for getting it right. The reverse mistake, the defense attorney's fallacy, treats the evidence as nearly worthless because many others could match.",
+   "word_family": ["defense attorney's fallacy (noun, the reverse error)"],
+   "distinctions": [
+    {
+     "vs": "base rate fallacy",
+     "note": "The base rate fallacy ignores how common something is to begin with; the prosecutor's fallacy is a version of it that also flips the conditional probability."
+    },
+    {
+     "vs": "conjunction fallacy",
+     "note": "The conjunction fallacy judges two things together as more likely than one alone; the prosecutor's fallacy reverses a conditional probability."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the prosecutor's fallacy",
+    "commit the prosecutor's fallacy",
+    "a textbook prosecutor's fallacy",
+    "the prosecutor's fallacy in court"
+   ],
+   "examples": {
+    "everyday": "Thinking the fingerprint match proves who did it, without asking how many people's prints could match, is the prosecutor's fallacy.",
+    "professional": "The fraud model flags 1% of honest accounts, but concluding that a flagged account is 99% likely to be fraud is the prosecutor's fallacy.",
+    "analytical": "The prosecutor's fallacy equates P(evidence | innocence) with P(innocence | evidence), ignoring the prior probability required by Bayes' theorem."
+   },
+   "analogy": "The prosecutor's fallacy is like thinking that because most basketball players are tall, most tall people play basketball.",
+   "etymology": "Named in 1987 by the psychologists William Thompson and Edward Schumann, because the error typically favors the prosecution in criminal trials.",
+   "common_mistakes": [
+    "Writing \"prosecutors fallacy\" without the apostrophe; the standard form is prosecutor's.",
+    "Thinking it applies only in court; it appears in medical tests, spam filters and fraud detection."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "conjunction fallacy",
+  "domains": ["statistics", "logic"],
+  "phonetic": "/kənˌdʒʌŋkʃən ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The error of judging that two things together are more likely than one of them alone, usually because the combination makes a more convincing story."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "guessing about someone",
+    "text": "Is he more likely to be a teacher, or a teacher who loves poetry? He seems so artsy. — Just a teacher. Picking the second is the conjunction fallacy."
+   },
+   {
+    "sense": "planning",
+    "text": "Their pitch had a detailed story about how the market would grow and the competitor would fail. — Every extra detail makes it less likely, not more. That's the conjunction fallacy."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Thinking that two things happening together is more likely than just one of them happening."
+   },
+   "pronunciation": {
+    "ipa": "/kənˌdʒʌŋkʃən ˈfæləsi/",
+    "respelling": "kun-junk-shun FAL-uh-see",
+    "tip": "Stress JUNK in conjunction and FAL in fallacy. The first syllable is weak: kun."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "The famous example is the \"Linda problem\" (Amos Tversky and Daniel Kahneman, 1983): Linda is described as a former philosophy student active in social justice causes, and most people judge \"Linda is a bank teller and a feminist\" more likely than \"Linda is a bank teller,\" which is impossible. Rich, specific stories feel more probable even though every added detail makes them less likely. It's worth remembering when reading forecasts and conspiracy theories.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "base rate fallacy",
+     "note": "The base rate fallacy ignores how common something is; the conjunction fallacy ignores that adding conditions can only lower a probability."
+    },
+    {
+     "vs": "conjunction",
+     "note": "In logic, a conjunction is an \"and\" statement; that's why the fallacy is named for it."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the conjunction fallacy",
+    "commit the conjunction fallacy",
+    "a classic demonstration of the conjunction fallacy",
+    "the conjunction fallacy and the Linda problem"
+   ],
+   "examples": {
+    "everyday": "Believing the elaborate rumor over the simple one because it has more details is the conjunction fallacy.",
+    "professional": "The risk team pointed out the conjunction fallacy in the forecast: it required five separate things to go right, so it was much less likely than it sounded.",
+    "analytical": "The conjunction fallacy violates the rule that P(A and B) can never exceed P(A), since every case of A and B is also a case of A."
+   },
+   "analogy": "The conjunction fallacy is like believing it's more likely to rain and be windy tomorrow than just to rain.",
+   "etymology": "Named by Amos Tversky and Daniel Kahneman in 1983; conjunction is from Latin conjunctio, \"a joining.\"",
+   "common_mistakes": [
+    "Thinking the more detailed story is more likely because it is more believable; probability and plausibility are different.",
+    "Confusing it with grammar: here conjunction means a logical \"and,\" not a part of speech."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "regression fallacy",
+  "domains": ["statistics", "logic"],
+  "phonetic": "/ɹɪˌɡɹɛʃən ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The error of explaining a natural return toward the average after an unusually high or low result by some cause, such as a treatment, praise or punishment, that did not actually produce it."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a cold remedy",
+    "text": "I took the herbal drops and my cold was gone in three days! — Colds go away on their own. Crediting the drops is the regression fallacy."
+   },
+   {
+    "sense": "coaching",
+    "text": "Every time I yell at the team after a bad game, they play better next time. — That's the regression fallacy. A really bad game is usually followed by a more normal one anyway."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Thinking something caused an improvement or decline that was really just things returning to normal."
+   },
+   "pronunciation": {
+    "ipa": "/ɹɪˌɡɹɛʃən ˈfæləsi/",
+    "respelling": "rih-gresh-un FAL-uh-see",
+    "tip": "Stress GRESH in regression and FAL in fallacy. The first syllable is weak: rih."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "Extreme results are partly luck, so the next result tends to be closer to average (regression to the mean). People act when things are at their worst, so whatever they did gets the credit for the recovery. Daniel Kahneman tells of flight instructors who believed that praise made pilots worse and yelling made them better, when both effects were just regression. Control groups are the usual fix.",
+   "word_family": ["regression to the mean (noun)"],
+   "distinctions": [
+    {
+     "vs": "regression to the mean",
+     "note": "Regression to the mean is the real statistical effect; the regression fallacy is the mistake of giving it a false cause."
+    },
+    {
+     "vs": "post hoc ergo propter hoc",
+     "note": "The regression fallacy is a special kind of post hoc error, where the thing that \"followed\" was a return to average."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the regression fallacy",
+    "commit the regression fallacy",
+    "an example of the regression fallacy",
+    "guard against the regression fallacy"
+   ],
+   "examples": {
+    "everyday": "The \"magazine cover jinx\" is the regression fallacy: athletes make the cover after an unusually great season, and the next season is usually more ordinary.",
+    "professional": "The city credited the new traffic cameras for fewer crashes, but they were installed after a record year; the drop may be the regression fallacy.",
+    "analytical": "The regression fallacy arises when units are selected for an intervention because of extreme scores, so later scores regress toward the mean regardless of the intervention's effect."
+   },
+   "analogy": "The regression fallacy is like doing a rain dance during a storm and taking credit when the sun comes out.",
+   "etymology": "From regression to the mean, a term from the statistician Francis Galton (19th century), + fallacy.",
+   "common_mistakes": [
+    "Thinking regression to the mean is a force that pulls results back; it is just what happens when luck is part of a result.",
+    "Confusing it with regression analysis, a statistical method, which shares the word but not the meaning."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "ecological fallacy",
+  "domains": ["statistics", "logic"],
+  "phonetic": "/ˌikəˌlɑdʒɪkəl ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The error of drawing conclusions about individuals from data about the groups they belong to, such as assuming a person shares the average traits of their city or country."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "travel",
+    "text": "People in that state are the richest in the country, so everybody there must be rich. — That's the ecological fallacy. An average says nothing about your neighbor."
+   },
+   {
+    "sense": "reading research",
+    "text": "Countries that eat more chocolate win more Nobel Prizes, so chocolate makes you smart? — That's the ecological fallacy, and probably correlation versus causation too."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Assuming that something true of a group on average is true of each person in it."
+   },
+   "pronunciation": {
+    "ipa": "/ˌikəˌlɑdʒɪkəl ˈfæləsi/",
+    "respelling": "ee-kuh-lah-jih-kul FAL-uh-see",
+    "tip": "Stress LAH in ecological and FAL in fallacy. Ecological starts with \"ee.\""
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "technical"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "The name confuses people: it has nothing to do with the environment. Ecological here means \"at the level of a group or area.\" A classic 1950 study by W. S. Robinson showed that states with more immigrants had higher literacy, even though immigrants as individuals were less likely to be literate, because immigrants tended to settle in states with high literacy. It matters in public health, elections and any analysis of averages.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "fallacy of division",
+     "note": "The fallacy of division says what is true of a whole is true of each part; the ecological fallacy is a statistical version, about group averages and individuals."
+    },
+    {
+     "vs": "stereotyping",
+     "note": "Stereotyping applies a belief about a group to an individual; the ecological fallacy is the research error behind many such beliefs."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the ecological fallacy",
+    "commit the ecological fallacy",
+    "risk the ecological fallacy",
+    "avoid the ecological fallacy"
+   ],
+   "examples": {
+    "everyday": "Assuming my coworker loves country music because she's from a state that votes a certain way is the ecological fallacy.",
+    "professional": "The study only had county-level data, so the authors warned against the ecological fallacy of applying the results to individual patients.",
+    "analytical": "The ecological fallacy arises because a correlation between group-level variables can differ in size and even in sign from the correlation among individuals."
+   },
+   "analogy": "The ecological fallacy is like assuming every student in a class scored 75 because the class average was 75.",
+   "etymology": "Named by the sociologist Hanan Selvin in 1958, from \"ecological correlation,\" a term for correlations between areas or groups.",
+   "common_mistakes": [
+    "Thinking it's about nature or the environment; ecological here means group-level.",
+    "Assuming group data is useless; it's fine for conclusions about groups, just not about individuals."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "McNamara fallacy",
+  "domains": ["statistics", "logic", "professional"],
+  "phonetic": "/ˌmæknəˈmæɹə ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The mistake of making decisions based only on what can be easily measured and ignoring or dismissing everything that can't; also called the quantitative fallacy."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "schools",
+    "text": "The school only cares about test scores now. — That's the McNamara fallacy. Curiosity and kindness don't show up on a spreadsheet, so they get ignored."
+   },
+   {
+    "sense": "at work",
+    "text": "My manager judges us by number of tickets closed. — McNamara fallacy. Someone who solves one hard problem looks worse than someone who closes ten easy ones."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Judging success only by numbers that are easy to measure and ignoring what can't be counted."
+   },
+   "pronunciation": {
+    "ipa": "/ˌmæknəˈmæɹə ˈfæləsi/",
+    "respelling": "mak-nuh-MAR-uh FAL-uh-see",
+    "tip": "Stress MAR in McNamara: mak-nuh-MAR-uh. The Mc is \"mak.\""
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "professional"],
+   "connotation": "Critical: it warns against blind trust in metrics.",
+   "usage_note": "The social scientist Daniel Yankelovich described it in four steps: measure what can easily be measured; disregard what can't; assume what can't be measured isn't important; then say it doesn't exist. It's often cited in management, medicine, education and tech, alongside Goodhart's law (\"when a measure becomes a target, it ceases to be a good measure\").",
+   "word_family": ["quantitative fallacy (noun, the same idea)"],
+   "distinctions": [
+    {
+     "vs": "Goodhart's law",
+     "note": "Goodhart's law says a number stops being useful once people aim at it; the McNamara fallacy is ignoring whatever has no number in the first place."
+    },
+    {
+     "vs": "streetlight effect",
+     "note": "The streetlight effect is looking for answers only where it's easy to look; the McNamara fallacy is the decision-making version, about measurement."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the McNamara fallacy",
+    "fall into the McNamara fallacy",
+    "a classic McNamara fallacy",
+    "warn against the McNamara fallacy"
+   ],
+   "examples": {
+    "everyday": "Judging a vacation only by how many sights we saw is the McNamara fallacy; we forgot to ask if we had fun.",
+    "professional": "The hospital tracked how fast patients were discharged but not whether they came back, a McNamara fallacy that made a worse service look better.",
+    "analytical": "The McNamara fallacy treats measurability as a criterion of importance, so unquantified outcomes drop out of the analysis by default."
+   },
+   "analogy": "The McNamara fallacy is like judging a meal by its calorie count and never tasting it.",
+   "etymology": "Named after Robert McNamara, U.S. Secretary of Defense in the 1960s, who measured progress in the Vietnam War largely by enemy body counts while overlooking harder-to-measure factors such as the public mood in Vietnam.",
+   "common_mistakes": [
+    "Taking it as an attack on all measurement; data is useful, the fallacy is ignoring what data leaves out.",
+    "Writing \"MacNamara\"; the spelling is McNamara."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "planning fallacy",
+  "domains": ["logic", "professional"],
+  "phonetic": "/ˌplænɪŋ ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The tendency to underestimate how much time, money or effort a task will take, even when you know similar tasks have taken longer before."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a home project",
+    "text": "Painting the kitchen will take an afternoon, tops. — You said that about the bathroom and it took two weekends. Planning fallacy."
+   },
+   {
+    "sense": "at work",
+    "text": "We can ship it by Friday. — Every sprint you say Friday and we ship on Wednesday of the next week. Let's account for the planning fallacy."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The habit of thinking a task will take less time and money than it really will."
+   },
+   "pronunciation": {
+    "ipa": "/ˌplænɪŋ ˈfæləsi/",
+    "respelling": "plan-ing FAL-uh-see",
+    "tip": "Stress PLAN and FAL: PLAN-ing FAL-uh-see. The -ing is light."
+   },
+   "us_usage": "common",
+   "register": ["neutral", "professional"],
+   "connotation": "Neutral and a bit self-deprecating; everyone does it.",
+   "usage_note": "Described by Daniel Kahneman and Amos Tversky in 1979. It's a bias more than a fallacy in an argument, but the name has stuck. People imagine the best-case path and forget interruptions, mistakes and surprises. The standard fix is the \"outside view\": look at how long similar projects actually took. Famous examples include large public buildings and transit projects that ran years late and far over budget.",
+   "word_family": ["Hofstadter's law (a joke version: it always takes longer than you expect, even when you take Hofstadter's law into account)"],
+   "distinctions": [
+    {
+     "vs": "optimism bias",
+     "note": "Optimism bias is the general tendency to expect good outcomes; the planning fallacy is that bias applied to time and cost estimates."
+    },
+    {
+     "vs": "sunk cost fallacy",
+     "note": "The planning fallacy makes a project look cheap at the start; the sunk cost fallacy keeps it going once it has run over."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the planning fallacy",
+    "fall victim to the planning fallacy",
+    "account for the planning fallacy",
+    "a classic case of the planning fallacy"
+   ],
+   "examples": {
+    "everyday": "Thanks to the planning fallacy, I always think I can get ready in ten minutes, and I'm always late.",
+    "professional": "To fight the planning fallacy, the team doubled its first estimate and compared it with the last three projects.",
+    "analytical": "The planning fallacy persists because people forecast from a scenario of their own plan (the inside view) rather than from the distribution of outcomes of comparable projects."
+   },
+   "analogy": "The planning fallacy is like packing for a trip by imagining perfect weather every day.",
+   "etymology": "Named by the psychologists Daniel Kahneman and Amos Tversky in 1979.",
+   "common_mistakes": [
+    "Thinking only lazy or careless people fall for it; experts do too, especially on their own projects.",
+    "Confusing it with bad luck; the point is that delays are predictable on average."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "historian's fallacy",
+  "domains": ["logic"],
+  "phonetic": "/hɪˌstɔɹiənz ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The error of assuming that people in the past knew what we know now, and judging their decisions as if they could have seen how things would turn out."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "talking about the past",
+    "text": "How could anyone have bought that stock in 2007? The crash was obvious! — Only now. That's the historian's fallacy."
+   },
+   {
+    "sense": "after a breakup",
+    "text": "I should have known he'd leave. — You're judging yourself with information you didn't have then. That's the historian's fallacy."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Judging past decisions as if the people making them knew what we know now."
+   },
+   "pronunciation": {
+    "ipa": "/hɪˌstɔɹiənz ˈfæləsi/",
+    "respelling": "hih-stor-ee-unz FAL-uh-see",
+    "tip": "Stress STOR in historian's and FAL in fallacy. The h at the start is pronounced: hih-STOR-ee-unz."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic"],
+   "connotation": "Neutral; it's a caution used by historians and analysts.",
+   "usage_note": "Named by the American historian David Hackett Fischer in his book Historians' Fallacies (1970). It is closely tied to hindsight bias, the feeling that we \"knew it all along.\" It matters in history, but also in reviewing accidents, medical errors and business failures: a fair review asks what the person knew at the time.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "hindsight bias",
+     "note": "Hindsight bias is the feeling that an outcome was predictable; the historian's fallacy is judging past people by that feeling."
+    },
+    {
+     "vs": "presentism",
+     "note": "Presentism judges the past by today's values; the historian's fallacy judges it by today's knowledge."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the historian's fallacy",
+    "commit the historian's fallacy",
+    "fall into the historian's fallacy",
+    "a version of the historian's fallacy"
+   ],
+   "examples": {
+    "everyday": "Blaming your grandparents for not saving more for retirement, when they had no idea how long they'd live, is the historian's fallacy.",
+    "professional": "The incident review avoided the historian's fallacy by asking what the engineer could see on her screen at 2 a.m., not what we found out later.",
+    "analytical": "The historian's fallacy credits historical agents with the historian's own information, so ordinary uncertainty looks like negligence or stupidity."
+   },
+   "analogy": "The historian's fallacy is like yelling at a movie character to check the basement when you've already read the plot summary.",
+   "etymology": "From the title of David Hackett Fischer's Historians' Fallacies: Toward a Logic of Historical Thought (1970).",
+   "common_mistakes": [
+    "Confusing it with presentism, which is about values, not knowledge.",
+    "Dropping the h: in American English historian is hih-STOR-ee-un."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "fallacy of division",
+  "domains": ["logic"],
+  "phonetic": "/ˌfæləsi əv dɪˈvɪʒən/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of assuming that what is true of a whole or a group must also be true of each of its parts or members; the reverse of the fallacy of composition."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "sports",
+    "text": "It's the best team in the league, so every player on it must be great. — Fallacy of division. Some of them barely play."
+   },
+   {
+    "sense": "a company",
+    "text": "That company is worth billions, so its interns must be rich. — Ha, that's the fallacy of division."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Assuming that each part of something has the same qualities as the whole."
+   },
+   "pronunciation": {
+    "ipa": "/ˌfæləsi əv dɪˈvɪʒən/",
+    "respelling": "fal-uh-see uv dih-VIZH-un",
+    "tip": "Stress VIZH in division: dih-VIZH-un. The s sounds like the s in \"vision.\" \"Of\" is weak: uv."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "Some properties pass from whole to parts (if a box is made entirely of wood, each piece is wood); many don't (a heavy machine has light screws; a rich country has poor citizens). The fallacy is assuming they always do. It pairs with the fallacy of composition, which goes the other way, from parts to whole. Its statistical cousin is the ecological fallacy.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "fallacy of composition",
+     "note": "Composition goes from parts to the whole (each player is great, so the team is great); division goes from the whole to the parts."
+    },
+    {
+     "vs": "ecological fallacy",
+     "note": "The ecological fallacy is a statistical form of division: applying a group's average to individuals."
+    }
+   ],
+   "antonyms": ["fallacy of composition"],
+   "collocations": [
+    "the fallacy of division",
+    "commit the fallacy of division",
+    "an example of the fallacy of division",
+    "the fallacies of composition and division"
+   ],
+   "examples": {
+    "everyday": "Thinking every dish at a famous restaurant is good because the restaurant has a great reputation is the fallacy of division.",
+    "professional": "Assuming each department is profitable because the company is profitable is the fallacy of division; two departments lost money last year.",
+    "analytical": "The fallacy of division fails for emergent properties: water is wet, but no single water molecule is wet."
+   },
+   "analogy": "The fallacy of division is like assuming every brick in a tall building must itself be tall.",
+   "etymology": "From Aristotle's Sophistical Refutations, which treats composition and division together as fallacies that depend on how words are combined or separated.",
+   "common_mistakes": [
+    "Mixing up division and composition; division goes from whole to parts.",
+    "Thinking no property passes from whole to parts; some do, so each case needs checking."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "continuum fallacy",
+  "domains": ["logic", "philosophy"],
+  "phonetic": "/kənˌtɪnjuəm ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of arguing that because there is no sharp line between two things, there is no real difference between them; also called the fallacy of the beard or the line-drawing fallacy."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a speeding ticket",
+    "text": "If 65 is okay, then 66 is okay, and 67, and so on, so why is 90 a problem? — That's the continuum fallacy. A fuzzy line is still a line."
+   },
+   {
+    "sense": "diet",
+    "text": "One more cookie won't make me unhealthy. — True, but if you keep saying that, it's the continuum fallacy."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Arguing that because there's no exact dividing line, two very different things aren't really different."
+   },
+   "pronunciation": {
+    "ipa": "/kənˌtɪnjuəm ˈfæləsi/",
+    "respelling": "kun-tin-yoo-um FAL-uh-see",
+    "tip": "Stress TIN in continuum and FAL in fallacy: kun-TIN-yoo-um."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "It comes from the old puzzle of the beard: one hair doesn't make a beard, and adding one hair to a non-beard never makes a beard, so there are no beards. But day and night are different even though dusk has no exact moment. Laws often draw a precise line (age 21, 65 miles per hour) exactly because nature doesn't supply one.",
+   "word_family": ["fallacy of the beard (noun, the same fallacy)"],
+   "distinctions": [
+    {
+     "vs": "slippery slope",
+     "note": "A slippery slope says a small step will lead to a big one; the continuum fallacy says that because the steps are small, the ends of the scale aren't different."
+    },
+    {
+     "vs": "sorites paradox",
+     "note": "The sorites paradox is the philosophical puzzle about vague words; the continuum fallacy is the bad argument built from it."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the continuum fallacy",
+    "commit the continuum fallacy",
+    "an example of the continuum fallacy",
+    "the continuum fallacy and vagueness"
+   ],
+   "examples": {
+    "everyday": "\"There's no exact point where a hill becomes a mountain, so there's no difference\" is the continuum fallacy.",
+    "professional": "The lawyer used the continuum fallacy, arguing that since no exact number defines a \"large\" fine, the large fine was arbitrary.",
+    "analytical": "The continuum fallacy infers the absence of a distinction from the absence of a precise boundary, which would make every vague predicate empty."
+   },
+   "analogy": "The continuum fallacy is like saying there's no difference between red and yellow because orange sits in between.",
+   "etymology": "Continuum is from Latin continuus, \"uninterrupted\"; the fallacy's older name, the fallacy of the beard, comes from the ancient Greek paradox about how many hairs make a beard.",
+   "common_mistakes": [
+    "Thinking any line drawn on a continuum is wrong; a line can be somewhat arbitrary and still useful.",
+    "Confusing it with the slippery slope, which is about consequences, not definitions."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "etymological fallacy",
+  "domains": ["logic", "literary"],
+  "phonetic": "/ˌɛtəməˌlɑdʒɪkəl ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The mistaken belief that a word's original or historical meaning is its true or correct meaning today."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a word argument",
+    "text": "You can't say the storm decimated the town. Decimate means to kill one in ten! — That's the etymological fallacy. Nobody uses it that way anymore."
+   },
+   {
+    "sense": "a compliment",
+    "text": "Did you know \"nice\" used to mean foolish? So you just insulted me. — Ha, that's the etymological fallacy. I meant nice."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The mistake of thinking a word's original meaning is its real meaning now."
+   },
+   "pronunciation": {
+    "ipa": "/ˌɛtəməˌlɑdʒɪkəl ˈfæləsi/",
+    "respelling": "et-uh-muh-lah-jih-kul FAL-uh-see",
+    "tip": "Stress LAH in etymological and FAL in fallacy: et-uh-muh-LAH-jih-kul FAL-uh-see."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic"],
+   "connotation": "Neutral; often used gently to correct a language pedant.",
+   "usage_note": "A word means what people use it to mean. Meanings shift all the time: \"awful\" once meant \"full of awe,\" \"silly\" meant \"blessed,\" and \"nice\" came from a Latin word for \"ignorant.\" Etymology is interesting and can explain a meaning, but it can't overrule current use. Learners: use a word's present meaning, as shown in this dictionary's definitions, not its history.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "genetic fallacy",
+     "note": "The genetic fallacy judges an idea by its origin; the etymological fallacy is the version applied to the meaning of words."
+    },
+    {
+     "vs": "folk etymology",
+     "note": "Folk etymology is a false story about where a word comes from; the etymological fallacy treats even the true origin as the true meaning."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the etymological fallacy",
+    "commit the etymological fallacy",
+    "a classic etymological fallacy",
+    "warn against the etymological fallacy"
+   ],
+   "examples": {
+    "everyday": "Saying a \"salary\" should be paid in salt because the word comes from salt is the etymological fallacy.",
+    "professional": "The editor rejected the complaint about \"decimate,\" calling it the etymological fallacy; every major dictionary lists the modern sense.",
+    "analytical": "The etymological fallacy assumes that semantic change is a corruption, when change is the normal condition of a living language."
+   },
+   "analogy": "The etymological fallacy is like insisting a grown adult must still be called by their baby nickname because that's what they were first called.",
+   "etymology": "Etymological is from Greek etymologia, \"study of the true sense of a word,\" from etymon, \"true\"; the name is ironic, since the fallacy is assuming the earliest sense is the \"true\" one.",
+   "common_mistakes": [
+    "Confusing etymology (word origins) with entomology (the study of insects).",
+    "Thinking etymology is useless; it explains meanings, it just doesn't fix them."
+   ],
+   "biblical_note": "Bible scholars warn about it too: a Hebrew or Greek word's root does not always tell you what it meant to the writer, so its use in context matters more than its origin.",
+   "traditions": []
+  }
+ },
+ {
+  "word": "moralistic fallacy",
+  "domains": ["philosophy", "logic"],
+  "phonetic": "/ˌmɔɹəˌlɪstɪk ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "The fallacy of assuming that what ought to be is the way things are, so that a fact is rejected because it seems morally unwelcome; the reverse of the naturalistic fallacy."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a study result",
+    "text": "That study can't be right; people shouldn't be that selfish. — Wishing people weren't selfish doesn't change the data. That's the moralistic fallacy."
+   },
+   {
+    "sense": "parenting",
+    "text": "Kids shouldn't need rewards to do chores, so rewards won't work. — That's the moralistic fallacy. Whether they should and whether it works are two questions."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Assuming something can't be true because it would be bad or wrong if it were."
+   },
+   "pronunciation": {
+    "ipa": "/ˌmɔɹəˌlɪstɪk ˈfæləsi/",
+    "respelling": "mor-uh-lis-tik FAL-uh-see",
+    "tip": "Stress LIS in moralistic and FAL in fallacy: mor-uh-LIS-tik FAL-uh-see."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic"],
+   "connotation": "Neutral and technical.",
+   "usage_note": "The naturalistic fallacy says \"it is, so it ought to be\"; the moralistic fallacy says \"it ought to be, so it is.\" The term was coined in the 1970s by the biologist Bernard Davis, in debates about whether science should study unwelcome questions about human nature. It is close to the appeal to consequences and to wishful thinking.",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "naturalistic fallacy",
+     "note": "The naturalistic fallacy moves from what is to what ought to be; the moralistic fallacy moves from what ought to be to what is."
+    },
+    {
+     "vs": "appeal to consequences",
+     "note": "The appeal to consequences rejects a claim because of its bad effects; the moralistic fallacy rejects it because it conflicts with moral ideals."
+    }
+   ],
+   "antonyms": ["naturalistic fallacy"],
+   "collocations": [
+    "the moralistic fallacy",
+    "commit the moralistic fallacy",
+    "the naturalistic and moralistic fallacies",
+    "a form of the moralistic fallacy"
+   ],
+   "examples": {
+    "everyday": "\"Nobody would lie on a dating app, that would be awful\" is the moralistic fallacy.",
+    "professional": "The review board warned that refusing to publish the unwelcome result would be the moralistic fallacy.",
+    "analytical": "The moralistic fallacy derives descriptive claims from normative premises, the mirror image of deriving an ought from an is."
+   },
+   "analogy": "The moralistic fallacy is like refusing to believe a storm is coming because storms shouldn't ruin weddings.",
+   "etymology": "Coined by the American microbiologist Bernard Davis in 1978 as a counterpart to G. E. Moore's naturalistic fallacy.",
+   "common_mistakes": [
+    "Confusing it with being moralistic (preachy); the fallacy is about reasoning from values to facts.",
+    "Mixing up which direction each fallacy goes: moralistic = ought to is; naturalistic = is to ought."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "intentional fallacy",
+  "domains": ["literary"],
+  "phonetic": "/ɪnˌtɛnʃənəl ˈfæləsi/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "In literary criticism, the supposed error of judging or interpreting a work by what its author meant to do, rather than by the work itself."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a book club",
+    "text": "The author said in an interview the ending is happy, so it's happy. — Some critics would call that the intentional fallacy. The book itself reads pretty sad."
+   },
+   {
+    "sense": "a song",
+    "text": "The singer says it's not about a breakup, so I'm wrong. — Not if you believe in the intentional fallacy. The lyrics are what we've got."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "The idea that it's a mistake to judge a book or poem by what the author says they meant."
+   },
+   "pronunciation": {
+    "ipa": "/ɪnˌtɛnʃənəl ˈfæləsi/",
+    "respelling": "in-ten-shuh-nul FAL-uh-see",
+    "tip": "Stress TEN in intentional and FAL in fallacy: in-TEN-shuh-nul FAL-uh-see."
+   },
+   "us_usage": "formal or literary",
+   "register": ["academic", "literary"],
+   "connotation": "Neutral; a technical term in literature classes.",
+   "usage_note": "Named in a 1946 essay by W. K. Wimsatt and Monroe Beardsley, leading figures of the New Criticism, who argued that a poem belongs to its readers once it is published. Many critics disagree and do use the author's intentions, so calling something \"the intentional fallacy\" takes a side in a debate. Related to the popular idea of \"the death of the author.\"",
+   "word_family": [],
+   "distinctions": [
+    {
+     "vs": "affective fallacy",
+     "note": "Wimsatt and Beardsley's companion term: judging a work by its emotional effect on readers instead of by the work itself."
+    },
+    {
+     "vs": "death of the author",
+     "note": "Roland Barthes's later idea that a text's meaning is made by its readers, not its author; it goes further than the intentional fallacy."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "the intentional fallacy",
+    "commit the intentional fallacy",
+    "Wimsatt and Beardsley's intentional fallacy",
+    "an argument against the intentional fallacy"
+   ],
+   "examples": {
+    "everyday": "My English teacher says quoting the author's tweets to explain the novel is the intentional fallacy.",
+    "professional": "The reviewer avoided the intentional fallacy by reading the film on its own terms instead of quoting the director's press notes.",
+    "analytical": "The intentional fallacy holds that an author's intention is neither available nor desirable as a standard for judging a literary work."
+   },
+   "analogy": "The intentional fallacy is like judging a cake by the recipe the baker meant to follow instead of tasting the cake.",
+   "etymology": "From the title of W. K. Wimsatt and Monroe C. Beardsley's 1946 essay \"The Intentional Fallacy.\"",
+   "common_mistakes": [
+    "Thinking it means the author did something wrong on purpose; it's about how critics interpret, not about the author.",
+    "Treating it as settled; many scholars reject it."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ },
+ {
+  "word": "black-and-white thinking",
+  "domains": ["feelings", "logic"],
+  "phonetic": "/ˌblæk ən ˈwaɪt ˌθɪŋkɪŋ/",
+  "meanings": [
+   {
+    "pos": "noun",
+    "senses": [
+     "A habit of seeing things in extremes, as all good or all bad, a success or a failure, with nothing in between; also called all-or-nothing thinking or splitting."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a bad grade",
+    "text": "I got a B on the test, so I'm a total failure. — That's black-and-white thinking. A B is a good grade."
+   },
+   {
+    "sense": "about people",
+    "text": "He forgot my birthday, so he's a terrible friend. — That's a bit black-and-white thinking. He's been great to you for ten years."
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "noun",
+    "definition": "Seeing everything as all good or all bad, with no middle ground."
+   },
+   "pronunciation": {
+    "ipa": "/ˌblæk ən ˈwaɪt ˌθɪŋkɪŋ/",
+    "respelling": "blak un WYT thing-king",
+    "tip": "Stress WHITE: blak-un-WYT thing-king. \"And\" shrinks to \"un.\""
+   },
+   "us_usage": "common",
+   "register": ["neutral"],
+   "connotation": "Critical but gentle: therapists use it to describe an unhelpful habit, not a moral failing.",
+   "usage_note": "Very common in American talk about mental health; cognitive behavioral therapy lists it as a cognitive distortion. Signal words include always, never, everyone, nobody, perfect, ruined. In arguments, it often shows up as a false dilemma (\"You're either with us or against us\"). The healthier alternative is called seeing shades of gray.",
+   "word_family": ["all-or-nothing thinking (noun, the same idea)", "black-and-white (adjective: a black-and-white view)"],
+   "distinctions": [
+    {
+     "vs": "false dilemma",
+     "note": "A false dilemma is an argument offering only two options; black-and-white thinking is the habit of mind that often produces it."
+    },
+    {
+     "vs": "catastrophizing",
+     "note": "Catastrophizing assumes the worst will happen; black-and-white thinking sees only extremes."
+    }
+   ],
+   "antonyms": ["shades of gray", "nuanced thinking"],
+   "collocations": [
+    "black-and-white thinking",
+    "fall into black-and-white thinking",
+    "challenge black-and-white thinking",
+    "a pattern of black-and-white thinking"
+   ],
+   "examples": {
+    "everyday": "Black-and-white thinking makes me quit my diet after one slice of cake, as if the whole week were ruined.",
+    "professional": "The manager's black-and-white thinking meant every project was either a triumph or a disaster, which made honest reviews hard.",
+    "analytical": "Black-and-white thinking collapses continuous variables into binary categories, discarding information about degree."
+   },
+   "analogy": "Black-and-white thinking is like a light switch with no dimmer: everything is either fully on or fully off.",
+   "etymology": "From black and white as opposites with no colors between them; the psychological sense became common in the late 20th century.",
+   "common_mistakes": [
+    "Writing it without hyphens before a noun; \"black-and-white thinking\" is hyphenated.",
+    "Confusing it with the literal \"black-and-white\" (a photo or film without color)."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
+ }
+]
