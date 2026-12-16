@@ -1,0 +1,2 @@
+# December 2026: point an entry to the base form of its expression.
+caught-off-guard | nuance.word_family | ["catch off guard (verb phrase)", "off guard (adverb phrase)", "guard (noun, verb)", "guarded (adjective)"]

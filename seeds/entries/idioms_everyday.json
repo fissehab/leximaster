@@ -3633,5 +3633,97 @@
    "biblical_note": "",
    "traditions": []
   }
+ },
+ {
+  "word": "catch off guard",
+  "domains": [
+   "idioms",
+   "feelings"
+  ],
+  "phonetic": "/ˌkætʃ ˌɔf ˈɡɑɹd/",
+  "meanings": [
+   {
+    "pos": "verb phrase",
+    "senses": [
+     "To surprise someone with something they are not ready for, such as a question, news or an event, so they have no time to prepare (usually \"catch someone off guard\"; often in the passive: \"be caught off guard\")."
+    ]
+   }
+  ],
+  "conversation": [
+   {
+    "sense": "a job interview",
+    "text": "Sorry I froze when they asked about salary. — Don't worry, that question catches everyone off guard."
+   },
+   {
+    "sense": "a warning",
+    "text": "I wanted to tell you before the meeting so the news doesn't catch you off guard. — Thanks for the heads-up."
+   },
+   {
+    "sense": "a surprise visit",
+    "text": "Why is the house such a mess? — Your parents showed up an hour early and caught us off guard!"
+   }
+  ],
+  "nuance": {
+   "core": {
+    "pos": "verb phrase",
+    "definition": "To surprise someone with something they aren't ready for."
+   },
+   "pronunciation": {
+    "ipa": "/ˌkætʃ ˌɔf ˈɡɑɹd/",
+    "respelling": "katch awf GAHRD",
+    "tip": "The main stress is on GUARD: catch-someone-off-GUARD. \"Off\" links to the word before it (caught-me-off), and the u in guard is silent: GAHRD."
+   },
+   "us_usage": "common",
+   "register": [
+    "neutral"
+   ],
+   "connotation": "Neutral to slightly negative: being caught off guard is uncomfortable, but nobody is blamed for it.",
+   "usage_note": "The person who is surprised usually goes in the middle: \"His question caught me off guard.\" The passive is just as common: \"I was caught off guard,\" \"We were completely caught off guard by the storm.\" The thing that surprises can be a person, a question, news or an event. At work, people often promise not to do it: \"I don't want this to catch you off guard, so...\" A natural reply when it happens: \"Wow, I didn't see that coming.\" Related: off guard (not alert), on guard (alert and ready).",
+   "word_family": [
+    "caught off guard (past, and passive: be caught off guard)",
+    "off guard (adverb phrase: not ready)",
+    "on guard (adverb phrase: alert, ready)",
+    "guarded (adjective: careful, not open)"
+   ],
+   "distinctions": [
+    {
+     "vs": "take someone by surprise",
+     "note": "Very close in meaning; take by surprise stresses that something was unexpected, catch off guard that you weren't ready for it."
+    },
+    {
+     "vs": "blindside",
+     "note": "Blindside is stronger and more negative: it suggests a harmful surprise, often an unfair one (\"The layoffs blindsided us\")."
+    },
+    {
+     "vs": "take someone aback",
+     "note": "Take aback (usually \"be taken aback\") adds shock or offense; catch off guard is milder."
+    }
+   ],
+   "antonyms": [
+    "give someone a heads-up",
+    "forewarn"
+   ],
+   "collocations": [
+    "catch someone off guard",
+    "completely catch someone off guard",
+    "be caught off guard by something",
+    "catch someone off guard with a question",
+    "don't want to catch you off guard"
+   ],
+   "examples": {
+    "everyday": "The first snow of the year always seems to catch drivers off guard, even though everyone knows it's coming.",
+    "professional": "Send the numbers to the client before the call so they don't catch anyone off guard.",
+    "analytical": "Negotiators sometimes raise a new demand late in the talks to catch the other side off guard before it can prepare an answer."
+   },
+   "analogy": "Catching someone off guard is like tossing them a ball when they're looking the other way.",
+   "etymology": "From fencing and boxing, where a fighter is off guard when not in the defensive position (the guard), and so easy to hit. In use since the 18th century.",
+   "common_mistakes": [
+    "Putting the person at the end: say \"It caught me off guard,\" not \"It caught off guard me.\"",
+    "Writing \"off-guard\" with a hyphen after a verb; the hyphen is used only before a noun (\"an off-guard moment\").",
+    "Pronouncing the u in guard; it is silent: GAHRD."
+   ],
+   "biblical_note": "",
+   "traditions": []
+  }
  }
 ]
